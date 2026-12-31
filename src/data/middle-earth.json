@@ -1,0 +1,343 @@
+[
+  {
+    "id": "me-rings-of-power-s1",
+    "title": "The Rings of Power (Season 1)",
+    "type": "series",
+    "era": "The Second Age",
+    "saga": "Rings of Power",
+    "releaseYear": 2022,
+    "inUniverseDate": "SA 1500s",
+    "runtimeMinutes": 540,
+    "essentialTag": "optional",
+    "chronologicalOrder": 1,
+    "releaseOrder": 7,
+    "synopsis": "Across the glittering realms of Elves, Dwarves, and Númenor, a relentless Galadriel hunts the faint signs of Sauron's return.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power",
+    "keyCharacters": [
+      {
+        "name": "Galadriel",
+        "role": "hero"
+      },
+      {
+        "name": "Elrond",
+        "role": "ally"
+      },
+      {
+        "name": "Arondir",
+        "role": "ally"
+      },
+      {
+        "name": "Sauron",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "me-rings-of-power-s2",
+    "title": "The Rings of Power (Season 2)",
+    "type": "series",
+    "era": "The Second Age",
+    "saga": "Rings of Power",
+    "releaseYear": 2024,
+    "inUniverseDate": "SA 1600s",
+    "runtimeMinutes": 520,
+    "essentialTag": "optional",
+    "chronologicalOrder": 2,
+    "releaseOrder": 8,
+    "synopsis": "Working from the shadows in Eregion, the Dark Lord deceives Celebrimbor into forging more Rings of Power as kingdoms fracture.",
+    "rating": 7.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power",
+    "keyCharacters": [
+      {
+        "name": "Galadriel",
+        "role": "hero"
+      },
+      {
+        "name": "Celebrimbor",
+        "role": "ally"
+      },
+      {
+        "name": "Durin IV",
+        "role": "ally"
+      },
+      {
+        "name": "Sauron",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "me-war-of-rohirrim",
+    "title": "The War of the Rohirrim",
+    "type": "film",
+    "era": "The Third Age",
+    "saga": "Legends of Rohan",
+    "releaseYear": 2024,
+    "inUniverseDate": "TA 2758",
+    "runtimeMinutes": 134,
+    "essentialTag": "optional",
+    "chronologicalOrder": 3,
+    "releaseOrder": 9,
+    "synopsis": "Nearly two centuries before Frodo's quest, King Helm Hammerhand and his fierce daughter Héra defend the fortress of Helm's Deep from Dunlending siege.",
+    "rating": 6.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20War%20of%20the%20Rohirrim",
+    "keyCharacters": [
+      {
+        "name": "Héra",
+        "role": "hero"
+      },
+      {
+        "name": "Helm Hammerhand",
+        "role": "ally"
+      },
+      {
+        "name": "Wulf",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/5d/LOTR_The_War_of_the_Rohirrim_poster.jpg"
+  },
+  {
+    "id": "me-hobbit-1",
+    "title": "The Hobbit: An Unexpected Journey",
+    "type": "film",
+    "era": "The Third Age",
+    "saga": "The Hobbit Trilogy",
+    "releaseYear": 2012,
+    "inUniverseDate": "TA 2941",
+    "runtimeMinutes": 169,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 4,
+    "releaseOrder": 4,
+    "synopsis": "Comfort-loving Bilbo Baggins joins Gandalf and thirteen Dwarves on a quest to reclaim Erebor—and stumbles upon a plain gold ring in the dark.",
+    "rating": 7.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Hobbit%20An%20Unexpected%20Journey",
+    "keyCharacters": [
+      {
+        "name": "Bilbo Baggins",
+        "role": "hero"
+      },
+      {
+        "name": "Gandalf",
+        "role": "ally"
+      },
+      {
+        "name": "Thorin Oakenshield",
+        "role": "ally"
+      },
+      {
+        "name": "Azog",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b3/The_Hobbit-_An_Unexpected_Journey.jpeg"
+  },
+  {
+    "id": "me-hobbit-2",
+    "title": "The Hobbit: The Desolation of Smaug",
+    "type": "film",
+    "era": "The Third Age",
+    "saga": "The Hobbit Trilogy",
+    "releaseYear": 2013,
+    "inUniverseDate": "TA 2941",
+    "runtimeMinutes": 161,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 5,
+    "releaseOrder": 5,
+    "synopsis": "Crossing Mirkwood and Lake-town, the Company reaches the Lonely Mountain only to wake the vast, cunning dragon sleeping beneath the gold.",
+    "rating": 7.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Hobbit%20The%20Desolation%20of%20Smaug",
+    "keyCharacters": [
+      {
+        "name": "Bilbo Baggins",
+        "role": "hero"
+      },
+      {
+        "name": "Thorin Oakenshield",
+        "role": "ally"
+      },
+      {
+        "name": "Legolas",
+        "role": "ally"
+      },
+      {
+        "name": "Smaug",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_Hobbit_-_The_Desolation_of_Smaug_theatrical_poster.jpg"
+  },
+  {
+    "id": "me-hobbit-3",
+    "title": "The Hobbit: The Battle of the Five Armies",
+    "type": "film",
+    "era": "The Third Age",
+    "saga": "The Hobbit Trilogy",
+    "releaseYear": 2014,
+    "inUniverseDate": "TA 2941",
+    "runtimeMinutes": 144,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 6,
+    "releaseOrder": 6,
+    "synopsis": "Greed draws Men, Elves, and Dwarves to the gates of Erebor until arriving Orc legions force ancient rivals to fight side by side.",
+    "rating": 7.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Hobbit%20The%20Battle%20of%20the%20Five%20Armies",
+    "keyCharacters": [
+      {
+        "name": "Bilbo Baggins",
+        "role": "hero"
+      },
+      {
+        "name": "Thorin Oakenshield",
+        "role": "ally"
+      },
+      {
+        "name": "Bard",
+        "role": "ally"
+      },
+      {
+        "name": "Azog",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e7/The_Hobbit_-_The_Battle_of_the_Five_Armies.png"
+  },
+  {
+    "id": "me-lotr-1",
+    "title": "The Fellowship of the Ring",
+    "type": "film",
+    "era": "War of the Ring",
+    "saga": "The Lord of the Rings",
+    "releaseYear": 2001,
+    "inUniverseDate": "TA 3018–3019",
+    "runtimeMinutes": 178,
+    "essentialTag": "essential",
+    "chronologicalOrder": 8,
+    "releaseOrder": 1,
+    "synopsis": "A meek Hobbit inherits the One Ring and sets out from the Shire with a fragile fellowship to cast it into the fires of Mount Doom.",
+    "rating": 8.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Fellowship%20of%20the%20Ring",
+    "keyCharacters": [
+      {
+        "name": "Frodo Baggins",
+        "role": "hero"
+      },
+      {
+        "name": "Aragorn",
+        "role": "ally"
+      },
+      {
+        "name": "Gandalf",
+        "role": "ally"
+      },
+      {
+        "name": "Saruman",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8e/The_Fellowship_of_the_Ring_cover.gif"
+  },
+  {
+    "id": "me-lotr-2",
+    "title": "The Two Towers",
+    "type": "film",
+    "era": "War of the Ring",
+    "saga": "The Lord of the Rings",
+    "releaseYear": 2002,
+    "inUniverseDate": "TA 3019",
+    "runtimeMinutes": 179,
+    "essentialTag": "essential",
+    "chronologicalOrder": 9,
+    "releaseOrder": 2,
+    "synopsis": "With the Fellowship broken, Frodo and Sam place uneasy trust in Gollum while their allies rally Rohan against Saruman's growing army.",
+    "rating": 8.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Two%20Towers",
+    "keyCharacters": [
+      {
+        "name": "Frodo Baggins",
+        "role": "hero"
+      },
+      {
+        "name": "Aragorn",
+        "role": "ally"
+      },
+      {
+        "name": "Samwise Gamgee",
+        "role": "ally"
+      },
+      {
+        "name": "Gollum",
+        "role": "antihero"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a1/The_Two_Towers_cover.gif"
+  },
+  {
+    "id": "me-lotr-3",
+    "title": "The Return of the King",
+    "type": "film",
+    "era": "War of the Ring",
+    "saga": "The Lord of the Rings",
+    "releaseYear": 2003,
+    "inUniverseDate": "TA 3019",
+    "runtimeMinutes": 201,
+    "essentialTag": "essential",
+    "chronologicalOrder": 10,
+    "releaseOrder": 3,
+    "synopsis": "Armies clash before Minas Tirith and the Black Gate to buy Frodo and Sam one final chance to finish the journey inside Mordor.",
+    "rating": 9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Return%20of%20the%20King",
+    "keyCharacters": [
+      {
+        "name": "Frodo Baggins",
+        "role": "hero"
+      },
+      {
+        "name": "Aragorn",
+        "role": "hero"
+      },
+      {
+        "name": "Samwise Gamgee",
+        "role": "ally"
+      },
+      {
+        "name": "Sauron",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/11/The_Return_of_the_King_cover.gif"
+  },
+  {
+    "id": "me-hunt-for-gollum",
+    "title": "The Hunt for Gollum",
+    "type": "film",
+    "era": "The Third Age",
+    "saga": "Untold Chapters",
+    "releaseYear": 2027,
+    "inUniverseDate": "TA 3001–3017 (Upcoming)",
+    "runtimeMinutes": 0,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 7,
+    "releaseOrder": 10,
+    "synopsis": "Between Bilbo's party and Frodo's flight from the Shire, Gandalf and Aragorn trace Gollum's shadow across Middle-earth before Sauron finds him first.",
+    "rating": 0,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Hunt%20for%20Gollum",
+    "status": "upcoming",
+    "keyCharacters": [
+      {
+        "name": "Aragorn",
+        "role": "hero"
+      },
+      {
+        "name": "Gandalf",
+        "role": "ally"
+      },
+      {
+        "name": "Gollum",
+        "role": "antihero"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a7/Huntforgollumposter1.jpg"
+  }
+]

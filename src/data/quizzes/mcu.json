@@ -1,0 +1,172 @@
+{
+  "slug": "mcu",
+  "loreTitle": "MCU Timeline Lore Exam",
+  "loreSubtitle": "Ten timed questions spanning the Infinity Saga, the Multiverse, and deep-cut Easter eggs.",
+  "timePerQuestionSeconds": 20,
+  "loreQuestions": [
+    {
+      "id": "mcu-q1",
+      "question": "Which country does Howard Stark discover vibranium in, allowing him to forge Captain America's shield?",
+      "options": ["Latveria", "Wakanda", "Sokovia", "Madripoor"],
+      "correctIndex": 1,
+      "explanation": "The rarest metal on Earth was discovered in Wakanda and forged into Steve Rogers' iconic circular shield.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "mcu-q2",
+      "question": "What is the name of the dwarf king who forges Stormbreaker for Thor on Nidavellir?",
+      "options": ["Eitri", "Volstagg", "Heimdall", "Mimir"],
+      "correctIndex": 0,
+      "explanation": "King Eitri survived Thanos' raid on Nidavellir and helped Thor ignite the dying star to forge Stormbreaker.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "mcu-q3",
+      "question": "Which Infinity Stone is hidden inside the Tesseract when we first see it?",
+      "options": ["Power Stone", "Mind Stone", "Space Stone", "Reality Stone"],
+      "correctIndex": 2,
+      "explanation": "The glowing blue Tesseract served as the containment cube for the Space Stone.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "mcu-q4",
+      "question": "In Captain America: The Winter Soldier, which former HYDRA scientist lives on inside an old computer bank?",
+      "options": ["Johann Schmidt", "Arnim Zola", "Baron Strucker", "Alexander Pierce"],
+      "correctIndex": 1,
+      "explanation": "Arnim Zola preserved his consciousness inside thousands of feet of vintage tape at Camp Lehigh.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "mcu-q5",
+      "question": "What is the designation of the main MCU reality according to the Illuminati in Multiverse of Madness?",
+      "options": ["Earth-199999", "Earth-616", "Earth-838", "Earth-1610"],
+      "correctIndex": 1,
+      "explanation": "Christine Palmer informs Doctor Strange that his home dimension is cataloged as Earth-616.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "mcu-q6",
+      "question": "What pseudonym does Natasha Romanoff use when infiltrating Stark Industries in Iron Man 2?",
+      "options": ["Elena Belova", "Natalie Rushman", "Laura Barton", "Kate Bishop"],
+      "correctIndex": 1,
+      "explanation": "Natasha poses as notary assistant Natalie Rushman to evaluate Tony Stark up close for Nick Fury.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "mcu-q7",
+      "question": "Which organization keeps watch over branching realities outside of normal time in Loki?",
+      "options": ["S.W.O.R.D.", "Damage Control", "Time Variance Authority", "The Ten Rings"],
+      "correctIndex": 2,
+      "explanation": "The Time Variance Authority (TVA) prunes rogue branches to maintain the Sacred Timeline.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "mcu-q8",
+      "question": "In Spider-Man: Homecoming, which classic Marvel character does small-time criminal Aaron Davis casually mention living in the neighborhood?",
+      "options": ["Eddie Brock", "Harry Osborn", "His nephew Miles", "Gwen Stacy"],
+      "correctIndex": 2,
+      "explanation": "Aaron Davis tells Spider-Man he doesn't want alien weapons near his nephew — a direct nod to Miles Morales.",
+      "difficulty": "expert"
+    },
+    {
+      "id": "mcu-q9",
+      "question": "What song does Peter Quill challenge Ronan to a dance-off to distract him in the first Guardians of the Galaxy?",
+      "options": ["Hooked on a Feeling", "Come and Get Your Love", "O-o-h Child", "Mr. Blue Sky"],
+      "correctIndex": 2,
+      "explanation": "Star-Lord sings The Five Stairsteps' 'O-o-h Child' to buy precious seconds for Rocket and Drax.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "mcu-q10",
+      "question": "How many possible futures does Doctor Strange review on Titan before telling Tony Stark only one succeeds?",
+      "options": ["14,000,605", "616,000", "1,400,605", "14,000,000"],
+      "correctIndex": 0,
+      "explanation": "Using the Time Stone, Strange scans 14,000,605 outcomes and spots exactly one victorious path.",
+      "difficulty": "rookie"
+    }
+  ],
+  "personalityTitle": "Which MCU Archetype Are You?",
+  "personalitySubtitle": "Five quick choices to match your instincts with an iconic Marvel hero.",
+  "personalityResults": [
+    {
+      "id": "iron-genius",
+      "title": "Iron Genius",
+      "subtitle": "Inspired by Tony Stark & Shuri",
+      "description": "You solve impossible crises before breakfast using sharp improvisation, bold prototypes, and dry humor under pressure.",
+      "traits": ["Inventor", "Strategist", "Quick-Witted"]
+    },
+    {
+      "id": "sentinel",
+      "title": "Sentinel of Duty",
+      "subtitle": "Inspired by Steve Rogers & Sam Wilson",
+      "description": "When everyone else bends under the weight of the moment, you plant your feet and rally the room around what is right.",
+      "traits": ["Steadfast", "Principled", "Loyal"]
+    },
+    {
+      "id": "mystic",
+      "title": "Keeper of the Mystic",
+      "subtitle": "Inspired by Doctor Strange & Wong",
+      "description": "You look ten moves beyond the obvious threat, studying the hidden rules so reality itself stays balanced.",
+      "traits": ["Perceptive", "Calm", "Foresighted"]
+    },
+    {
+      "id": "cosmic-rebel",
+      "title": "Cosmic Rebel",
+      "subtitle": "Inspired by Star-Lord & Rocket",
+      "description": "Rules feel more like gentle suggestions when you have a killer playlist, a loyal crew, and a wildly improbable plan.",
+      "traits": ["Improviser", "Heart-First", "Fearless"]
+    }
+  ],
+  "personalityQuestions": [
+    {
+      "id": "mcu-p1",
+      "prompt": "A crisis hits your city with ten minutes to spare. What is your first move?",
+      "options": [
+        { "label": "Build a quick workaround with whatever tech is nearby", "resultId": "iron-genius" },
+        { "label": "Organize everyone and get civilians to safety first", "resultId": "sentinel" },
+        { "label": "Pause and trace the root cause before reacting", "resultId": "mystic" },
+        { "label": "Wing a distraction loud enough to buy the team a shot", "resultId": "cosmic-rebel" }
+      ]
+    },
+    {
+      "id": "mcu-p2",
+      "prompt": "Pick your ideal home base.",
+      "options": [
+        { "label": "A glass-walled workshop humming with prototypes", "resultId": "iron-genius" },
+        { "label": "A grounded neighborhood spot close to real people", "resultId": "sentinel" },
+        { "label": "A quiet sanctum packed with ancient archives", "resultId": "mystic" },
+        { "label": "A battered starship heading somewhere uncharted", "resultId": "cosmic-rebel" }
+      ]
+    },
+    {
+      "id": "mcu-p3",
+      "prompt": "What bothers you most in a teammate?",
+      "options": [
+        { "label": "Settling for clunky, outdated thinking", "resultId": "iron-genius" },
+        { "label": "Cutting ethical corners to win faster", "resultId": "sentinel" },
+        { "label": "Ignoring long-term consequences", "resultId": "mystic" },
+        { "label": "Taking themselves way too seriously", "resultId": "cosmic-rebel" }
+      ]
+    },
+    {
+      "id": "mcu-p4",
+      "prompt": "Choose a signature artifact.",
+      "options": [
+        { "label": "Nano-suit gauntlets tailored to every contingency", "resultId": "iron-genius" },
+        { "label": "An unbreakable vibranium shield", "resultId": "sentinel" },
+        { "label": "A Sling Ring opening doors across realms", "resultId": "mystic" },
+        { "label": "A vintage mixtape and dual blasters", "resultId": "cosmic-rebel" }
+      ]
+    },
+    {
+      "id": "mcu-p5",
+      "prompt": "After saving the day, how do you unwind?",
+      "options": [
+        { "label": "Tinkering with upgrade #43 late into the night", "resultId": "iron-genius" },
+        { "label": "A quiet morning run and catching up with old friends", "resultId": "sentinel" },
+        { "label": "Tea, silence, and a book no one else can read", "resultId": "mystic" },
+        { "label": "Karaoke, bad jokes, and plotting the next detour", "resultId": "cosmic-rebel" }
+      ]
+    }
+  ]
+}

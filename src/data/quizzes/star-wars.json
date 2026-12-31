@@ -1,0 +1,177 @@
+{
+  "slug": "star-wars",
+  "loreTitle": "Galactic Lore Exam",
+  "loreSubtitle": "Ten timed questions from the High Republic and Clone Wars to the New Republic frontier.",
+  "timePerQuestionSeconds": 20,
+  "loreQuestions": [
+    {
+      "id": "sw-q1",
+      "question": "In Star Wars timeline notation, what do the letters 'BBY' and 'ABY' measure from?",
+      "options": [
+        "Battle of Bespin Year",
+        "Battle of Yavin",
+        "Battle of Endor",
+        "Birth of Yoda"
+      ],
+      "correctIndex": 1,
+      "explanation": "The galactic calendar pivots around the destruction of the first Death Star at the Battle of Yavin.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "sw-q2",
+      "question": "On which planet do the Rebels intercept the Death Star plans in Rogue One?",
+      "options": ["Jedha", "Eadu", "Scarif", "Mustafar"],
+      "correctIndex": 2,
+      "explanation": "The Citadel Tower on the tropical world of Scarif housed the Imperial archive containing Project Stardust.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "sw-q3",
+      "question": "What is the real name of the character affectionately called 'Baby Yoda' in The Mandalorian?",
+      "options": ["Yaddle", "Grogu", "Paz Vizsla", "Bo-Katan"],
+      "correctIndex": 1,
+      "explanation": "Ahsoka Tano communicates with the Force-sensitive child and reveals his name is Grogu.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "sw-q4",
+      "question": "What is the name of the prison complex where Cassian Andor leads an escape in Andor Season 1?",
+      "options": ["Kessel", "Narkina 5", "Nur", "Lothal"],
+      "correctIndex": 1,
+      "explanation": "Locked inside the brutal Narkina 5 facility, Cassian rallies Kino Loy and the floor crew to swim for freedom.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "sw-q5",
+      "question": "Who originally forged the legendary black-bladed Darksaber?",
+      "options": ["Tarre Vizsla", "Pre Vizsla", "Mace Windu", "Revan"],
+      "correctIndex": 0,
+      "explanation": "Tarre Vizsla, the first Mandalorian inducted into the Jedi Order, crafted the unique weapon.",
+      "difficulty": "expert"
+    },
+    {
+      "id": "sw-q6",
+      "question": "What is the name of the starship crewed by Hera, Kanan, Ezra, Sabine, Zeb, and Chopper in Rebels?",
+      "options": ["Razor Crest", "The Ghost", "Slave I", "Tantive IV"],
+      "correctIndex": 1,
+      "explanation": "Hera Syndulla's modified VCX-100 freighter, the Ghost, became an icon of early Rebel cells.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "sw-q7",
+      "question": "Which Jedi Master serves as Ahsoka Tano's mentor during The Clone Wars?",
+      "options": ["Obi-Wan Kenobi", "Anakin Skywalker", "Plo Koon", "Yoda"],
+      "correctIndex": 1,
+      "explanation": "Anakin Skywalker trained Ahsoka Tano through the fiercest battles of the Clone Wars.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "sw-q8",
+      "question": "Which legendary Imperial officer returns from an uncharted galaxy in Ahsoka Season 1?",
+      "options": ["Grand Moff Tarkin", "Director Krennic", "Grand Admiral Thrawn", "Admiral Piett"],
+      "correctIndex": 2,
+      "explanation": "Grand Admiral Thrawn returns from Peridea, posing an existential threat to the fledgling New Republic.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "sw-q9",
+      "question": "In The Empire Strikes Back, which asteroid-hiding bounty hunter actually tracks the Millennium Falcon to Bespin?",
+      "options": ["Bossk", "IG-88", "Boba Fett", "Dengar"],
+      "correctIndex": 2,
+      "explanation": "Boba Fett correctly guesses Han Solo's garbage-float trick and quietly shadows the Falcon to Cloud City.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "sw-q10",
+      "question": "Approximately how many years before A New Hope is The Acolyte set?",
+      "options": ["32 years", "50 years", "100 years", "132 years"],
+      "correctIndex": 3,
+      "explanation": "Set in 132 BBY during the late High Republic, The Acolyte unfolds 132 years before the Battle of Yavin in A New Hope.",
+      "difficulty": "expert"
+    }
+  ],
+  "personalityTitle": "Which Star Wars Path Are You?",
+  "personalitySubtitle": "Five choices to align your compass across the galaxy far, far away.",
+  "personalityResults": [
+    {
+      "id": "jedi",
+      "title": "Jedi Guardian",
+      "subtitle": "The Force & Discipline",
+      "description": "Balanced and empathetic, you step calmly into chaos to protect peace without letting anger take the wheel.",
+      "traits": ["Mindful", "Steady", "Compassionate"]
+    },
+    {
+      "id": "rebel",
+      "title": "Rebel Strategist",
+      "subtitle": "The Alliance · Hope Under Odds",
+      "description": "When an empire looks unstoppable, you unite ordinary voices, build clever networks, and turn grit into victory.",
+      "traits": ["Resourceful", "Courageous", "Driven"]
+    },
+    {
+      "id": "mandalorian",
+      "title": "Mandalorian Foundling",
+      "subtitle": "Clan & Honor",
+      "description": "Actions mean louder words than speeches. Once you pledge loyalty to your found family, nothing breaks your word.",
+      "traits": ["Resilient", "Devoted", "Self-Reliant"]
+    },
+    {
+      "id": "rogue",
+      "title": "Outer Rim Rogue",
+      "subtitle": "Cantinas & Hyperspace",
+      "description": "You dodge tidy plans, fly faster than anyone expects, and always end up saving the galaxy almost by accident.",
+      "traits": ["Witty", "Adaptable", "Independent"]
+    }
+  ],
+  "personalityQuestions": [
+    {
+      "id": "sw-p1",
+      "prompt": "Pick your favorite corner of the galaxy.",
+      "options": [
+        { "label": "Quiet temples surrounded by ancient trees", "resultId": "jedi" },
+        { "label": "Bustling secret hangars packed with fighters", "resultId": "rebel" },
+        { "label": "Rugged frontier worlds far from the Core", "resultId": "mandalorian" },
+        { "label": "Neon spaceports and crowded cantinas", "resultId": "rogue" }
+      ]
+    },
+    {
+      "id": "sw-p2",
+      "prompt": "A patrol ship hails you on an unscheduled stop. What do you do?",
+      "options": [
+        { "label": "Speak calmly and de-escalate without drawing attention", "resultId": "jedi" },
+        { "label": "Transmit forged clearance codes and keep moving", "resultId": "rebel" },
+        { "label": "Prepare shields and stand your ground", "resultId": "mandalorian" },
+        { "label": "Bluff wildly while warming up the hyperdrive", "resultId": "rogue" }
+      ]
+    },
+    {
+      "id": "sw-p3",
+      "prompt": "What matters most to you in a crew?",
+      "options": [
+        { "label": "Shared patience and emotional trust", "resultId": "jedi" },
+        { "label": "Commitment to a cause bigger than ourselves", "resultId": "rebel" },
+        { "label": "Unbreakable loyalty through thick and thin", "resultId": "mandalorian" },
+        { "label": "Sharp reflexes and knowing when to improvise", "resultId": "rogue" }
+      ]
+    },
+    {
+      "id": "sw-p4",
+      "prompt": "Pick your ideal gear.",
+      "options": [
+        { "label": "A finely tuned lightsaber built with patience", "resultId": "jedi" },
+        { "label": "Encrypted comms and a reliable flight helmet", "resultId": "rebel" },
+        { "label": "Battered beskar armor and a whistling jetpack", "resultId": "mandalorian" },
+        { "label": "A trusty sidearm and the fastest hunk of junk", "resultId": "rogue" }
+      ]
+    },
+    {
+      "id": "sw-p5",
+      "prompt": "What keeps you hopeful in dark times?",
+      "options": [
+        { "label": "Trusting the quiet balance beneath the noise", "resultId": "jedi" },
+        { "label": "Every small act of courage adds up", "resultId": "rebel" },
+        { "label": "Protecting the one person counting on you", "resultId": "mandalorian" },
+        { "label": "There is always one more escape lane ahead", "resultId": "rogue" }
+      ]
+    }
+  ]
+}

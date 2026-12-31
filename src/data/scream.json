@@ -1,0 +1,243 @@
+[
+  {
+    "id": "sc-scream-1",
+    "title": "Scream",
+    "type": "film",
+    "era": "Original Trilogy",
+    "saga": "Woodsboro Origins",
+    "releaseYear": 1996,
+    "inUniverseDate": "1996",
+    "runtimeMinutes": 111,
+    "essentialTag": "essential",
+    "chronologicalOrder": 1,
+    "releaseOrder": 1,
+    "synopsis": "A horror-obsessed killer in a stark white mask begins terrorizing high schooler Sidney Prescott and her friends in the quiet town of Woodsboro.",
+    "rating": 7.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%201996",
+    "keyCharacters": [
+      {
+        "name": "Sidney Prescott",
+        "role": "hero"
+      },
+      {
+        "name": "Gale Weathers",
+        "role": "ally"
+      },
+      {
+        "name": "Dewey Riley",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/86/Scream_%281996_film%29_poster.jpg"
+  },
+  {
+    "id": "sc-scream-2",
+    "title": "Scream 2",
+    "type": "film",
+    "era": "Original Trilogy",
+    "saga": "Woodsboro Origins",
+    "releaseYear": 1997,
+    "inUniverseDate": "1997",
+    "runtimeMinutes": 120,
+    "essentialTag": "essential",
+    "chronologicalOrder": 2,
+    "releaseOrder": 2,
+    "synopsis": "Two years after Woodsboro, Sidney starts fresh at Windsor College—until a copycat Ghostface arrives alongside the premiere of Stab.",
+    "rating": 6.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%202",
+    "keyCharacters": [
+      {
+        "name": "Sidney Prescott",
+        "role": "hero"
+      },
+      {
+        "name": "Gale Weathers",
+        "role": "ally"
+      },
+      {
+        "name": "Randy Meeks",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7f/Scream_2.jpg"
+  },
+  {
+    "id": "sc-scream-3",
+    "title": "Scream 3",
+    "type": "film",
+    "era": "Original Trilogy",
+    "saga": "Woodsboro Origins",
+    "releaseYear": 2000,
+    "inUniverseDate": "2000",
+    "runtimeMinutes": 116,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 3,
+    "releaseOrder": 3,
+    "synopsis": "When cast members of Stab 3 begin dying in script order on a Hollywood lot, Sidney is drawn out of seclusion to confront a buried family secret.",
+    "rating": 5.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%203",
+    "keyCharacters": [
+      {
+        "name": "Sidney Prescott",
+        "role": "hero"
+      },
+      {
+        "name": "Gale Weathers",
+        "role": "ally"
+      },
+      {
+        "name": "Dewey Riley",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/19/Scream3_ver2.jpg"
+  },
+  {
+    "id": "sc-scream-4",
+    "title": "Scream 4",
+    "type": "film",
+    "era": "Legacy & Requel",
+    "saga": "Woodsboro Returns",
+    "releaseYear": 2011,
+    "inUniverseDate": "2011",
+    "runtimeMinutes": 111,
+    "essentialTag": "essential",
+    "chronologicalOrder": 4,
+    "releaseOrder": 4,
+    "synopsis": "Sidney returns home on a book tour ten years after her last ordeal, colliding with a new generation desperate to reboot the massacre for fame.",
+    "rating": 6.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%204",
+    "keyCharacters": [
+      {
+        "name": "Sidney Prescott",
+        "role": "hero"
+      },
+      {
+        "name": "Kirby Reed",
+        "role": "ally"
+      },
+      {
+        "name": "Dewey Riley",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d8/Scream4Poster.jpg"
+  },
+  {
+    "id": "sc-scream-5",
+    "title": "Scream",
+    "type": "film",
+    "era": "Legacy & Requel",
+    "saga": "The Carpenter Era",
+    "releaseYear": 2022,
+    "inUniverseDate": "2022",
+    "runtimeMinutes": 114,
+    "essentialTag": "essential",
+    "chronologicalOrder": 5,
+    "releaseOrder": 5,
+    "synopsis": "Twenty-five years after the original murders, a brutal new Ghostface pulls sisters Sam and Tara Carpenter back toward Sidney, Gale, and Dewey.",
+    "rating": 6.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%202022",
+    "keyCharacters": [
+      {
+        "name": "Sam Carpenter",
+        "role": "hero"
+      },
+      {
+        "name": "Tara Carpenter",
+        "role": "hero"
+      },
+      {
+        "name": "Sidney Prescott",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/24/Scream2022film.jpeg"
+  },
+  {
+    "id": "sc-scream-6",
+    "title": "Scream VI",
+    "type": "film",
+    "era": "Legacy & Requel",
+    "saga": "The Carpenter Era",
+    "releaseYear": 2023,
+    "inUniverseDate": "2023",
+    "runtimeMinutes": 122,
+    "essentialTag": "essential",
+    "chronologicalOrder": 6,
+    "releaseOrder": 6,
+    "synopsis": "Seeking anonymity in New York City, the Core Four discover that Ghostface thrives just as easily in crowded subways and dark alleys.",
+    "rating": 6.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%20VI",
+    "keyCharacters": [
+      {
+        "name": "Sam Carpenter",
+        "role": "hero"
+      },
+      {
+        "name": "Tara Carpenter",
+        "role": "hero"
+      },
+      {
+        "name": "Gale Weathers",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/Scream_VI_poster.jpg"
+  },
+  {
+    "id": "sc-scream-7",
+    "title": "Scream 7",
+    "type": "film",
+    "era": "New Blood",
+    "saga": "Woodsboro Returns",
+    "releaseYear": 2026,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 114,
+    "essentialTag": "essential",
+    "chronologicalOrder": 7,
+    "releaseOrder": 7,
+    "synopsis": "A quiet town built for a fresh start shatters when a new Ghostface targets Sidney Prescott's daughter, forcing the ultimate survivor back into the fight.",
+    "rating": 6.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Scream%207",
+    "keyCharacters": [
+      {
+        "name": "Sidney Prescott",
+        "role": "hero"
+      },
+      {
+        "name": "Gale Weathers",
+        "role": "ally"
+      },
+      {
+        "name": "Ghostface",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c2/Scream_7_%28poster%29.jpg"
+  }
+]

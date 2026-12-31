@@ -1,0 +1,287 @@
+[
+  {
+    "id": "mhcu-stree",
+    "title": "Stree",
+    "type": "film",
+    "era": "Chanderi Folklore",
+    "saga": "Core Legends",
+    "releaseYear": 2018,
+    "inUniverseDate": "2018",
+    "runtimeMinutes": 127,
+    "essentialTag": "essential",
+    "chronologicalOrder": 1,
+    "releaseOrder": 1,
+    "synopsis": "Every festival season in Chanderi, a vengeful spirit abducts men alone at night until a quirky tailor and his friends uncover the legend's secret.",
+    "rating": 7.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Stree%202018",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Vicky",
+        "role": "hero"
+      },
+      {
+        "name": "Bittu",
+        "role": "ally"
+      },
+      {
+        "name": "Rudra",
+        "role": "ally"
+      },
+      {
+        "name": "Stree",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4f/Stree_-_2018_Movie_Poster.jpg"
+  },
+  {
+    "id": "mhcu-roohi",
+    "title": "Roohi",
+    "type": "film",
+    "era": "Chanderi Folklore",
+    "saga": "Companion Tales",
+    "releaseYear": 2021,
+    "inUniverseDate": "2021",
+    "runtimeMinutes": 134,
+    "essentialTag": "optional",
+    "chronologicalOrder": 2,
+    "releaseOrder": 2,
+    "synopsis": "Two bumbling small-town reporters kidnap a bride for a forced wedding only to discover she is possessed by a restless spirit with her own demands.",
+    "rating": 4.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Roohi%202021",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Bhawra",
+        "role": "hero"
+      },
+      {
+        "name": "Kattanni",
+        "role": "ally"
+      },
+      {
+        "name": "Afza",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/Roohi_film_poster.jpg"
+  },
+  {
+    "id": "mhcu-bhediya",
+    "title": "Bhediya",
+    "type": "film",
+    "era": "Forests & Myths",
+    "saga": "Core Legends",
+    "releaseYear": 2022,
+    "inUniverseDate": "2022",
+    "runtimeMinutes": 156,
+    "essentialTag": "essential",
+    "chronologicalOrder": 3,
+    "releaseOrder": 3,
+    "synopsis": "Bitten by a mystical wolf in Arunachal Pradesh, a road contractor begins transforming nightly while caught between modern progress and ancient folklore.",
+    "rating": 6.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Bhediya%202022",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Bhaskar",
+        "role": "hero"
+      },
+      {
+        "name": "Janardan",
+        "role": "ally"
+      },
+      {
+        "name": "Dr. Anika",
+        "role": "ally"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Bhediya_poster.jpg"
+  },
+  {
+    "id": "mhcu-munjya",
+    "title": "Munjya",
+    "type": "film",
+    "era": "Forests & Myths",
+    "saga": "Core Legends",
+    "releaseYear": 2024,
+    "inUniverseDate": "2024",
+    "runtimeMinutes": 123,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 4,
+    "releaseOrder": 4,
+    "synopsis": "A timid young man visiting his ancestral Konkan village accidentally wakes a mischievous folkloric spirit obsessed with finding a bride.",
+    "rating": 6.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Munjya%202024",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Bittu",
+        "role": "hero"
+      },
+      {
+        "name": "Bela",
+        "role": "ally"
+      },
+      {
+        "name": "Munjya",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/39/Munjya_2024.jpg"
+  },
+  {
+    "id": "mhcu-stree-2",
+    "title": "Stree 2",
+    "type": "film",
+    "era": "The Crossover Era",
+    "saga": "Core Legends",
+    "releaseYear": 2024,
+    "inUniverseDate": "2024",
+    "runtimeMinutes": 147,
+    "essentialTag": "essential",
+    "chronologicalOrder": 5,
+    "releaseOrder": 5,
+    "synopsis": "Chanderi faces a terrifying headless terror named Sarkata, forcing Vicky's gang to seek help from familiar ghosts and supernatural allies.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Stree%202",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Vicky",
+        "role": "hero"
+      },
+      {
+        "name": "Mystery Woman",
+        "role": "ally"
+      },
+      {
+        "name": "Bhaskar",
+        "role": "ally"
+      },
+      {
+        "name": "Sarkata",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a1/Stree_2.jpg"
+  },
+  {
+    "id": "mhcu-thamma",
+    "title": "Thamma",
+    "type": "film",
+    "era": "The Crossover Era",
+    "saga": "Core Legends",
+    "releaseYear": 2025,
+    "inUniverseDate": "2025",
+    "runtimeMinutes": 148,
+    "essentialTag": "essential",
+    "chronologicalOrder": 6,
+    "releaseOrder": 6,
+    "synopsis": "A bloody folklore romance weaves immortal creatures straight into the wider supernatural web connecting Chanderi, Bhediya, and Munjya.",
+    "rating": 6.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Thamma%202025",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Alok",
+        "role": "hero"
+      },
+      {
+        "name": "Tadaka",
+        "role": "ally"
+      },
+      {
+        "name": "Yakshasan",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4e/Thamma_film_poster.jpg"
+  },
+  {
+    "id": "mhcu-shakti-shalini",
+    "title": "Shakti Shalini",
+    "type": "film",
+    "era": "Next Generation",
+    "saga": "Upcoming Folklore",
+    "releaseYear": 2027,
+    "inUniverseDate": "2027 (Upcoming)",
+    "runtimeMinutes": 0,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 7,
+    "releaseOrder": 7,
+    "synopsis": "An ordinary woman steps forward as an unlikely supernatural protector when a vengeful spirit threatens to breach the mortal world.",
+    "rating": 0,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Shakti%20Shalini",
+    "status": "upcoming",
+    "keyCharacters": [
+      {
+        "name": "Shakti",
+        "role": "hero"
+      },
+      {
+        "name": "Vengeful Spirit",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mhcu-bhediya-2",
+    "title": "Bhediya 2",
+    "type": "film",
+    "era": "Next Generation",
+    "saga": "Upcoming Folklore",
+    "releaseYear": 2027,
+    "inUniverseDate": "TBD (Upcoming)",
+    "runtimeMinutes": 0,
+    "essentialTag": "essential",
+    "chronologicalOrder": 8,
+    "releaseOrder": 8,
+    "synopsis": "Bhaskar returns to confront a larger pack of supernatural threats testing his fragile balance between human instinct and the beast within.",
+    "rating": 0,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Bhediya%202",
+    "status": "upcoming",
+    "keyCharacters": [
+      {
+        "name": "Bhaskar",
+        "role": "hero"
+      },
+      {
+        "name": "Janardan",
+        "role": "ally"
+      }
+    ]
+  },
+  {
+    "id": "mhcu-stree-3",
+    "title": "Stree 3",
+    "type": "film",
+    "era": "Next Generation",
+    "saga": "Upcoming Folklore",
+    "releaseYear": 2027,
+    "inUniverseDate": "TBD (Upcoming)",
+    "runtimeMinutes": 0,
+    "essentialTag": "essential",
+    "chronologicalOrder": 9,
+    "releaseOrder": 9,
+    "synopsis": "Chanderi's defenders assemble once more as the folklore universe converges toward its biggest battle yet.",
+    "rating": 0,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Stree%203",
+    "status": "upcoming",
+    "keyCharacters": [
+      {
+        "name": "Vicky",
+        "role": "hero"
+      },
+      {
+        "name": "Mystery Woman",
+        "role": "ally"
+      },
+      {
+        "name": "Bhaskar",
+        "role": "ally"
+      }
+    ]
+  }
+]

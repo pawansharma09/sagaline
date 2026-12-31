@@ -1,0 +1,90 @@
+{
+  "mcu": {
+    "wikipediaPages": [
+      "List of Marvel Cinematic Universe films",
+      "Outline of the Marvel Cinematic Universe"
+    ],
+    "wikidataId": "Q642878"
+  },
+  "dc": {
+    "wikipediaPages": [
+      "DC Universe (franchise)",
+      "DC Extended Universe"
+    ],
+    "wikidataId": "Q18281265"
+  },
+  "x-men": {
+    "wikipediaPages": [
+      "X-Men (film series)"
+    ],
+    "wikidataId": "Q1062052"
+  },
+  "star-wars": {
+    "wikipediaPages": [
+      "List of Star Wars films",
+      "List of Star Wars television series"
+    ],
+    "wikidataId": "Q462"
+  },
+  "monsterverse": {
+    "wikipediaPages": [
+      "Monsterverse"
+    ],
+    "wikidataId": "Q28923505"
+  },
+  "alien": {
+    "wikipediaPages": [
+      "Alien (franchise)",
+      "Predator (franchise)"
+    ],
+    "wikidataId": "Q474717"
+  },
+  "yrf-spy": {
+    "wikipediaPages": [
+      "YRF Spy Universe"
+    ],
+    "wikidataId": "Q116268393"
+  },
+  "lcu": {
+    "wikipediaPages": [
+      "Lokesh Cinematic Universe"
+    ],
+    "wikidataId": "Q112581808"
+  },
+  "maddock-horror": {
+    "wikipediaPages": [
+      "Maddock Horror Comedy Universe"
+    ],
+    "wikidataId": "Q126912858"
+  },
+  "cop-universe": {
+    "wikipediaPages": [
+      "Rohit Shetty's Cop Universe"
+    ],
+    "wikidataId": "Q65083123"
+  },
+  "conjuring": {
+    "wikipediaPages": [
+      "The Conjuring Universe"
+    ],
+    "wikidataId": "Q27964207"
+  },
+  "scream": {
+    "wikipediaPages": [
+      "Scream (franchise)"
+    ],
+    "wikidataId": "Q1048436"
+  },
+  "middle-earth": {
+    "wikipediaPages": [
+      "Middle-earth in film"
+    ],
+    "wikidataId": "Q13430184"
+  },
+  "wizarding-world": {
+    "wikipediaPages": [
+      "Wizarding World"
+    ],
+    "wikidataId": "Q467007"
+  }
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "yrf-ek-tha-tiger",
+    "title": "Ek Tha Tiger",
+    "type": "film",
+    "era": "The Tiger Files",
+    "saga": "RAW & ISI Origins",
+    "releaseYear": 2012,
+    "inUniverseDate": "2012",
+    "runtimeMinutes": 132,
+    "essentialTag": "essential",
+    "chronologicalOrder": 1,
+    "releaseOrder": 1,
+    "synopsis": "Veteran RAW agent Tiger falls for a scientist's caretaker in Dublin, only to discover her true allegiance puts both of them on the run.",
+    "rating": 5.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Ek%20Tha%20Tiger",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Tiger",
+        "role": "hero"
+      },
+      {
+        "name": "Zoya",
+        "role": "antihero"
+      },
+      {
+        "name": "Gopi",
+        "role": "ally"
+      },
+      {
+        "name": "Abrar",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2d/Ek_Tha_Tiger_theatrical_poster.jpg"
+  },
+  {
+    "id": "yrf-tiger-zinda-hai",
+    "title": "Tiger Zinda Hai",
+    "type": "film",
+    "era": "The Tiger Files",
+    "saga": "RAW & ISI Origins",
+    "releaseYear": 2017,
+    "inUniverseDate": "2017",
+    "runtimeMinutes": 162,
+    "essentialTag": "essential",
+    "chronologicalOrder": 2,
+    "releaseOrder": 2,
+    "synopsis": "Pulled out of hiding in Austria, Tiger and Zoya join forces on a high-stakes rescue to free kidnapped Indian and Pakistani nurses in Iraq.",
+    "rating": 5.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Tiger%20Zinda%20Hai",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Tiger",
+        "role": "hero"
+      },
+      {
+        "name": "Zoya",
+        "role": "hero"
+      },
+      {
+        "name": "Abu Usman",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/22/Tiger_Zinda_Hai_poster.jpg"
+  },
+  {
+    "id": "yrf-war",
+    "title": "War",
+    "type": "film",
+    "era": "The Kabir Files",
+    "saga": "Crossovers & Escalation",
+    "releaseYear": 2019,
+    "inUniverseDate": "2019",
+    "runtimeMinutes": 156,
+    "essentialTag": "essential",
+    "chronologicalOrder": 3,
+    "releaseOrder": 3,
+    "synopsis": "When elite RAW officer Kabir seemingly turns rogue, his sharpest protégé Khalid is tasked with hunting him down across three continents.",
+    "rating": 6.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=War%202019",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Kabir",
+        "role": "hero"
+      },
+      {
+        "name": "Khalid",
+        "role": "hero"
+      },
+      {
+        "name": "Col. Luthra",
+        "role": "ally"
+      },
+      {
+        "name": "Rizwan Ilyasi",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/6f/War_official_poster.jpg"
+  },
+  {
+    "id": "yrf-pathaan",
+    "title": "Pathaan",
+    "type": "film",
+    "era": "Joint Operations",
+    "saga": "Crossovers & Escalation",
+    "releaseYear": 2023,
+    "inUniverseDate": "2023",
+    "runtimeMinutes": 146,
+    "essentialTag": "essential",
+    "chronologicalOrder": 4,
+    "releaseOrder": 4,
+    "synopsis": "An exiled RAW agent leads a covert JOCR unit alongside a former ISI operative to stop a disgruntled mercenary from unleashing a deadly virus.",
+    "rating": 5.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Pathaan%202023",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Pathaan",
+        "role": "hero"
+      },
+      {
+        "name": "Rubai",
+        "role": "antihero"
+      },
+      {
+        "name": "Col. Luthra",
+        "role": "ally"
+      },
+      {
+        "name": "Jim",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c3/Pathaan_film_poster.jpg"
+  },
+  {
+    "id": "yrf-tiger-3",
+    "title": "Tiger 3",
+    "type": "film",
+    "era": "Joint Operations",
+    "saga": "Crossovers & Escalation",
+    "releaseYear": 2023,
+    "inUniverseDate": "2023",
+    "runtimeMinutes": 156,
+    "essentialTag": "essential",
+    "chronologicalOrder": 5,
+    "releaseOrder": 5,
+    "synopsis": "Framed as a traitor by a vengeful ex-agent, Tiger fights to clear his name and protect his family with unexpected backup from old allies.",
+    "rating": 5.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Tiger%203",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Tiger",
+        "role": "hero"
+      },
+      {
+        "name": "Zoya",
+        "role": "hero"
+      },
+      {
+        "name": "Pathaan",
+        "role": "ally"
+      },
+      {
+        "name": "Aatish Rehman",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f8/Tiger_3_poster.jpg"
+  },
+  {
+    "id": "yrf-war-2",
+    "title": "War 2",
+    "type": "film",
+    "era": "New Blood & Global Threats",
+    "saga": "Next Chapter",
+    "releaseYear": 2025,
+    "inUniverseDate": "2025",
+    "runtimeMinutes": 173,
+    "essentialTag": "essential",
+    "chronologicalOrder": 6,
+    "releaseOrder": 6,
+    "synopsis": "Kabir faces a formidable new operative drawn into a sprawling shadow war that pushes the Spy Universe onto an even bigger stage.",
+    "rating": 6.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=War%202%202025",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Kabir",
+        "role": "hero"
+      },
+      {
+        "name": "Vikram",
+        "role": "antihero"
+      },
+      {
+        "name": "Kavya",
+        "role": "ally"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f5/War_2_official_poster.jpg"
+  },
+  {
+    "id": "yrf-alpha",
+    "title": "Alpha",
+    "type": "film",
+    "era": "New Blood & Global Threats",
+    "saga": "Next Chapter",
+    "releaseYear": 2026,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 140,
+    "essentialTag": "essential",
+    "chronologicalOrder": 7,
+    "releaseOrder": 7,
+    "synopsis": "Two fierce young agents spearhead the franchise's first female-led mission against a calculating syndicate closing in on Indian intelligence.",
+    "rating": 6.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Alpha%202026",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Agent Alpha",
+        "role": "hero"
+      },
+      {
+        "name": "Col. Luthra",
+        "role": "ally"
+      },
+      {
+        "name": "Syndicate Chief",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "yrf-pathaan-2",
+    "title": "Pathaan 2",
+    "type": "film",
+    "era": "New Blood & Global Threats",
+    "saga": "Next Chapter",
+    "releaseYear": 2027,
+    "inUniverseDate": "TBD (Upcoming)",
+    "runtimeMinutes": 0,
+    "essentialTag": "essential",
+    "chronologicalOrder": 8,
+    "releaseOrder": 8,
+    "synopsis": "Pathaan returns for an escalating global showdown setting the stage for the universe's next major crossover chapter.",
+    "rating": 0,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Pathaan%202",
+    "status": "upcoming",
+    "keyCharacters": [
+      {
+        "name": "Pathaan",
+        "role": "hero"
+      },
+      {
+        "name": "Rubai",
+        "role": "ally"
+      },
+      {
+        "name": "Col. Luthra",
+        "role": "ally"
+      }
+    ]
+  }
+]

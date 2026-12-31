@@ -1,0 +1,420 @@
+[
+  {
+    "id": "ww-fantastic-beasts-1",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "type": "film",
+    "era": "Global Wizarding War",
+    "saga": "Fantastic Beasts",
+    "releaseYear": 2016,
+    "inUniverseDate": "1926",
+    "runtimeMinutes": 133,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 1,
+    "releaseOrder": 9,
+    "synopsis": "Magizoologist Newt Scamander arrives in 1926 New York with a suitcase full of magical creatures—and accidentally steps into a rising dark movement.",
+    "rating": 7.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Fantastic%20Beasts%20and%20Where%20to%20Find%20Them",
+    "keyCharacters": [
+      {
+        "name": "Newt Scamander",
+        "role": "hero"
+      },
+      {
+        "name": "Tina Goldstein",
+        "role": "ally"
+      },
+      {
+        "name": "Jacob Kowalski",
+        "role": "ally"
+      },
+      {
+        "name": "Grindelwald",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0b/FBAWTFT-poster.jpg"
+  },
+  {
+    "id": "ww-fantastic-beasts-2",
+    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "type": "film",
+    "era": "Global Wizarding War",
+    "saga": "Fantastic Beasts",
+    "releaseYear": 2018,
+    "inUniverseDate": "1927",
+    "runtimeMinutes": 134,
+    "essentialTag": "optional",
+    "chronologicalOrder": 2,
+    "releaseOrder": 10,
+    "synopsis": "Escaping custody, Gellert Grindelwald gathers devoted followers in Paris as a younger Albus Dumbledore enlists Newt to cross his path.",
+    "rating": 6.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Fantastic%20Beasts%20The%20Crimes%20of%20Grindelwald",
+    "keyCharacters": [
+      {
+        "name": "Newt Scamander",
+        "role": "hero"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "role": "ally"
+      },
+      {
+        "name": "Credence",
+        "role": "antihero"
+      },
+      {
+        "name": "Grindelwald",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3c/Fantastic_Beasts_-_The_Crimes_of_Grindelwald_Poster.png"
+  },
+  {
+    "id": "ww-fantastic-beasts-3",
+    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "type": "film",
+    "era": "Global Wizarding War",
+    "saga": "Fantastic Beasts",
+    "releaseYear": 2022,
+    "inUniverseDate": "1932",
+    "runtimeMinutes": 142,
+    "essentialTag": "optional",
+    "chronologicalOrder": 3,
+    "releaseOrder": 11,
+    "synopsis": "Bound by an unbreakable blood pact, Dumbledore assembles an unlikely team of wizards and a loyal baker to outmaneuver Grindelwald's rise.",
+    "rating": 6.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Fantastic%20Beasts%20The%20Secrets%20of%20Dumbledore",
+    "keyCharacters": [
+      {
+        "name": "Albus Dumbledore",
+        "role": "hero"
+      },
+      {
+        "name": "Newt Scamander",
+        "role": "hero"
+      },
+      {
+        "name": "Jacob Kowalski",
+        "role": "ally"
+      },
+      {
+        "name": "Grindelwald",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/34/Fantastic_Beasts-_The_Secrets_of_Dumbledore.png"
+  },
+  {
+    "id": "ww-hp-1",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "type": "film",
+    "era": "Years at Hogwarts",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2001,
+    "inUniverseDate": "1991–1992",
+    "runtimeMinutes": 152,
+    "essentialTag": "essential",
+    "chronologicalOrder": 4,
+    "releaseOrder": 1,
+    "synopsis": "On his eleventh birthday, Harry Potter discovers he is a wizard and boards the Hogwarts Express into a world of wonder, friendship, and danger.",
+    "rating": 7.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Sorcerers%20Stone",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Hermione Granger",
+        "role": "ally"
+      },
+      {
+        "name": "Ron Weasley",
+        "role": "ally"
+      },
+      {
+        "name": "Voldemort",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/6b/Harry_Potter_and_the_Philosopher%27s_Stone_Book_Cover.jpg"
+  },
+  {
+    "id": "ww-hp-2",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "type": "film",
+    "era": "Years at Hogwarts",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2002,
+    "inUniverseDate": "1992–1993",
+    "runtimeMinutes": 161,
+    "essentialTag": "essential",
+    "chronologicalOrder": 5,
+    "releaseOrder": 2,
+    "synopsis": "Eerie whispers echo through Hogwarts' corridors as students turn to stone, drawing Harry, Ron, and Hermione into a forgotten fifty-year mystery.",
+    "rating": 7.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Chamber%20of%20Secrets",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Hermione Granger",
+        "role": "ally"
+      },
+      {
+        "name": "Ron Weasley",
+        "role": "ally"
+      },
+      {
+        "name": "Tom Riddle",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/5c/Harry_Potter_and_the_Chamber_of_Secrets.jpg"
+  },
+  {
+    "id": "ww-hp-3",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "type": "film",
+    "era": "Years at Hogwarts",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2004,
+    "inUniverseDate": "1993–1994",
+    "runtimeMinutes": 142,
+    "essentialTag": "essential",
+    "chronologicalOrder": 6,
+    "releaseOrder": 3,
+    "synopsis": "With escaped convict Sirius Black reportedly closing in on Hogwarts, Dementors patrol the grounds while Harry uncovers the truth about his parents.",
+    "rating": 7.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Hermione Granger",
+        "role": "ally"
+      },
+      {
+        "name": "Sirius Black",
+        "role": "antihero"
+      },
+      {
+        "name": "Peter Pettigrew",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a0/Harry_Potter_and_the_Prisoner_of_Azkaban.jpg"
+  },
+  {
+    "id": "ww-hp-4",
+    "title": "Harry Potter and the Goblet of Fire",
+    "type": "film",
+    "era": "Years at Hogwarts",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2005,
+    "inUniverseDate": "1994–1995",
+    "runtimeMinutes": 157,
+    "essentialTag": "essential",
+    "chronologicalOrder": 7,
+    "releaseOrder": 4,
+    "synopsis": "Unexpectedly entered into the perilous Triwizard Tournament, Harry faces dragons, depths, and a dark turning point for the entire wizarding world.",
+    "rating": 7.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Goblet%20of%20Fire",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Cedric Diggory",
+        "role": "ally"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "role": "ally"
+      },
+      {
+        "name": "Voldemort",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/Harry_Potter_and_the_Goblet_of_Fire_cover.png"
+  },
+  {
+    "id": "ww-hp-5",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "type": "film",
+    "era": "Second Wizarding War",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2007,
+    "inUniverseDate": "1995–1996",
+    "runtimeMinutes": 138,
+    "essentialTag": "essential",
+    "chronologicalOrder": 8,
+    "releaseOrder": 5,
+    "synopsis": "As the Ministry denies Voldemort's return and installs a tyrannical overseer, Harry secretly trains classmates in practical defense magic.",
+    "rating": 7.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Order%20of%20the%20Phoenix",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Sirius Black",
+        "role": "ally"
+      },
+      {
+        "name": "Dolores Umbridge",
+        "role": "villain"
+      },
+      {
+        "name": "Voldemort",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/70/Harry_Potter_and_the_Order_of_the_Phoenix.jpg"
+  },
+  {
+    "id": "ww-hp-6",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "type": "film",
+    "era": "Second Wizarding War",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2009,
+    "inUniverseDate": "1996–1997",
+    "runtimeMinutes": 153,
+    "essentialTag": "essential",
+    "chronologicalOrder": 9,
+    "releaseOrder": 6,
+    "synopsis": "Dumbledore guides Harry through old memories to uncover Voldemort's hidden weakness, while darkness quietly breaches Hogwarts' walls.",
+    "rating": 7.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Half-Blood%20Prince",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "role": "ally"
+      },
+      {
+        "name": "Severus Snape",
+        "role": "antihero"
+      },
+      {
+        "name": "Draco Malfoy",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b5/Harry_Potter_and_the_Half-Blood_Prince_cover.png"
+  },
+  {
+    "id": "ww-hp-7",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "type": "film",
+    "era": "Second Wizarding War",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2010,
+    "inUniverseDate": "1997–1998",
+    "runtimeMinutes": 146,
+    "essentialTag": "essential",
+    "chronologicalOrder": 10,
+    "releaseOrder": 7,
+    "synopsis": "Skipping their final year at school, Harry, Ron, and Hermione go on the run searching for the Horcruxes sustaining Voldemort's power.",
+    "rating": 7.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Deathly%20Hallows%20Part%201",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Hermione Granger",
+        "role": "ally"
+      },
+      {
+        "name": "Ron Weasley",
+        "role": "ally"
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "ww-hp-8",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "type": "film",
+    "era": "Second Wizarding War",
+    "saga": "The Boy Who Lived",
+    "releaseYear": 2011,
+    "inUniverseDate": "1998",
+    "runtimeMinutes": 130,
+    "essentialTag": "essential",
+    "chronologicalOrder": 11,
+    "releaseOrder": 8,
+    "synopsis": "The hunt culminates in a sweeping nocturnal battle for Hogwarts where every secret, sacrifice, and loyalty meets its final test.",
+    "rating": 8.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20and%20the%20Deathly%20Hallows%20Part%202",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Neville Longbottom",
+        "role": "ally"
+      },
+      {
+        "name": "Severus Snape",
+        "role": "antihero"
+      },
+      {
+        "name": "Voldemort",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/df/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2.jpg"
+  },
+  {
+    "id": "ww-hp-series-s1",
+    "title": "Harry Potter (Series · Season 1)",
+    "type": "series",
+    "era": "Television Adaptation",
+    "saga": "HBO Retelling",
+    "releaseYear": 2026,
+    "inUniverseDate": "Year One (Retold)",
+    "runtimeMinutes": 460,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 12,
+    "releaseOrder": 12,
+    "synopsis": "A faithful eight-episode reimagining of Harry's first year at Hogwarts, giving beloved chapters, classrooms, and side characters room to breathe.",
+    "rating": 8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Harry%20Potter%20HBO%20series",
+    "keyCharacters": [
+      {
+        "name": "Harry Potter",
+        "role": "hero"
+      },
+      {
+        "name": "Hermione Granger",
+        "role": "ally"
+      },
+      {
+        "name": "Ron Weasley",
+        "role": "ally"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "role": "ally"
+      }
+    ]
+  }
+]

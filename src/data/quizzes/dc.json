@@ -1,0 +1,177 @@
+{
+  "slug": "dc",
+  "loreTitle": "DC Multiverse Lore Exam",
+  "loreSubtitle": "Ten timed questions covering Gotham, Metropolis, Oa, Themyscira, and Elseworlds.",
+  "timePerQuestionSeconds": 20,
+  "loreQuestions": [
+    {
+      "id": "dc-q1",
+      "question": "In Man of Steel, what does the Kryptonian symbol on Clark Kent's chest stand for?",
+      "options": ["Justice", "Hope", "Truth", "Strength"],
+      "correctIndex": 1,
+      "explanation": "Jor-El explains that the crest of the House of El translates to 'hope' on Krypton.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "dc-q2",
+      "question": "What is the name of the hidden island home of Wonder Woman and the Amazons?",
+      "options": ["Atlantis", "Khandaq", "Themyscira", "Corto Maltese"],
+      "correctIndex": 2,
+      "explanation": "Concealed from the world of men by the gods, Themyscira is the sanctuary of the Amazons.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "dc-q3",
+      "question": "In The Batman (2022), which tool does the Riddler leave behind at the very first crime scene?",
+      "options": ["A silver coin", "A carpet tucker", "A playing card", "A brass compass"],
+      "correctIndex": 1,
+      "explanation": "Investigators recover a bloodied carpet tucker that later unlocks a hidden clue beneath Mayor Mitchell's floor.",
+      "difficulty": "expert"
+    },
+    {
+      "id": "dc-q4",
+      "question": "What word must Billy Batson shout to transform into Shazam?",
+      "options": ["Krypton", "Thunder", "Shazam", "Aegis"],
+      "correctIndex": 2,
+      "explanation": "Speaking the wizard's name — Shazam — summons the lightning bolt granting Billy his powers.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "dc-q5",
+      "question": "In The Suicide Squad (2021), what is the codename of Amanda Waller's covert mission to Corto Maltese?",
+      "options": ["Project Starfish", "Task Force Beta", "Operation Cadmus", "Project Checkmate"],
+      "correctIndex": 0,
+      "explanation": "Task Force X is sent to destroy Jotunheim and erase all traces of Project Starfish.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "dc-q6",
+      "question": "What is the name of the giant eagle companion who travels with Christopher Smith in Peacemaker?",
+      "options": ["Vigilante", "Eagly", "Talon", "Freedom"],
+      "correctIndex": 1,
+      "explanation": "Eagly is fiercely loyal to Peacemaker and routinely steals scenes across Season 1.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "dc-q7",
+      "question": "In Blue Beetle, what alien company's relic bonds with Jaime Reyes?",
+      "options": ["LexCorp", "Kord Industries", "Queen Consolidated", "Stagg Enterprises"],
+      "correctIndex": 1,
+      "explanation": "The ancient scarab Khaji-Da is recovered from Kord Industries before choosing Jaime as its host.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "dc-q8",
+      "question": "In The Penguin (2024), which iconic Gotham crime family does Sofia Falcone challenge for control of the city?",
+      "options": ["The Cobblepots", "The Thorne Syndicate", "The Maronis and her own Falcone line", "The Court of Owls"],
+      "correctIndex": 2,
+      "explanation": "Fresh out of Arkham, Sofia reshapes her family's empire into the Gigantes amid the Maroni rivalry.",
+      "difficulty": "fan"
+    },
+    {
+      "id": "dc-q9",
+      "question": "Which iconic comic-book dog joins Kara Zor-El in DCU Chapter One's Supergirl (2026)?",
+      "options": ["Ace", "Krypto", "Streaky", "Comet"],
+      "correctIndex": 1,
+      "explanation": "Krypto the Superdog travels alongside both Superman and Kara across DCU Chapter One.",
+      "difficulty": "rookie"
+    },
+    {
+      "id": "dc-q10",
+      "question": "In Zack Snyder's Justice League, which three groups originally buried the Mother Boxes to keep them apart?",
+      "options": [
+        "Amazons, Atlanteans, and Humans",
+        "Kryptonians, Green Lanterns, and Humans",
+        "Amazons, Lanterns, and Thanagarians",
+        "Atlanteans, Old Gods, and Martians"
+      ],
+      "correctIndex": 0,
+      "explanation": "After repelling Darkseid's ancient invasion, the Amazons, Atlanteans, and Men each hid one Mother Box.",
+      "difficulty": "fan"
+    }
+  ],
+  "personalityTitle": "Which DC Faction Matches You?",
+  "personalitySubtitle": "Answer five rapid prompts to discover your place in the DC Universe.",
+  "personalityResults": [
+    {
+      "id": "beacon",
+      "title": "Beacon of Hope",
+      "subtitle": "Metropolis · House of El",
+      "description": "You believe compassion is a superpower, stepping forward to inspire people even when cynicism feels easier.",
+      "traits": ["Optimistic", "Protective", "Warm"]
+    },
+    {
+      "id": "detective",
+      "title": "Shadow Detective",
+      "subtitle": "Gotham City · The Dark Knight",
+      "description": "You read every room like a puzzle board, preparing three contingencies before anyone notices a storm is coming.",
+      "traits": ["Relentless", "Sharp", "Composed"]
+    },
+    {
+      "id": "warrior",
+      "title": "Warrior of Truth",
+      "subtitle": "Themyscira · Amazon Champion",
+      "description": "Honesty and grace guide your every move, backed by fierce courage whenever innocence needs defending.",
+      "traits": ["Honorable", "Bold", "Empathetic"]
+    },
+    {
+      "id": "lantern",
+      "title": "Emerald Will",
+      "subtitle": "Oa · Green Lantern Corps",
+      "description": "Driven by sheer determination and imagination, you step into unknown territory and refuse to blink in the dark.",
+      "traits": ["Fearless", "Resolute", "Creative"]
+    }
+  ],
+  "personalityQuestions": [
+    {
+      "id": "dc-p1",
+      "prompt": "Pick the city atmosphere where you feel most alive.",
+      "options": [
+        { "label": "Sunlit skyscrapers and a busy newsroom", "resultId": "beacon" },
+        { "label": "Rain-slicked rooftops glowing in amber neon", "resultId": "detective" },
+        { "label": "Coastal cliffs and timeless marble temples", "resultId": "warrior" },
+        { "label": "A distant frontier under unfamiliar stars", "resultId": "lantern" }
+      ]
+    },
+    {
+      "id": "dc-p2",
+      "prompt": "How do you earn someone's trust?",
+      "options": [
+        { "label": "Showing up openly when they need help most", "resultId": "beacon" },
+        { "label": "Keeping promises quietly without fanfare", "resultId": "detective" },
+        { "label": "Speaking hard truths with respect", "resultId": "warrior" },
+        { "label": "Holding steady when everything feels impossible", "resultId": "lantern" }
+      ]
+    },
+    {
+      "id": "dc-p3",
+      "prompt": "A locked vault stands between you and a vital clue. Your approach?",
+      "options": [
+        { "label": "Ask the people inside why they locked it away", "resultId": "beacon" },
+        { "label": "Study the blueprint and bypass it unseen", "resultId": "detective" },
+        { "label": "Confront whoever holds the key head-on", "resultId": "warrior" },
+        { "label": "Imagine a brand-new tool to crack it open", "resultId": "lantern" }
+      ]
+    },
+    {
+      "id": "dc-p4",
+      "prompt": "Which motto resonates deepest?",
+      "options": [
+        { "label": "Lead with kindness, always", "resultId": "beacon" },
+        { "label": "Stay prepared; stay vigilant", "resultId": "detective" },
+        { "label": "Truth outlasts every shadow", "resultId": "warrior" },
+        { "label": "Willpower writes the next chapter", "resultId": "lantern" }
+      ]
+    },
+    {
+      "id": "dc-p5",
+      "prompt": "What drives you to keep going on your hardest days?",
+      "options": [
+        { "label": "Believing tomorrow can be better", "resultId": "beacon" },
+        { "label": "Finishing the promise you made to yourself", "resultId": "detective" },
+        { "label": "Protecting the bond with the people you love", "resultId": "warrior" },
+        { "label": "Refusing to let fear make the final call", "resultId": "lantern" }
+      ]
+    }
+  ]
+}

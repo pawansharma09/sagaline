@@ -1,0 +1,2096 @@
+[
+  {
+    "id": "mcu-eyes-of-wakanda",
+    "title": "Eyes of Wakanda",
+    "type": "series",
+    "era": "Origins & Ancient Past",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "1260 BC–1896",
+    "runtimeMinutes": 124,
+    "essentialTag": "optional",
+    "chronologicalOrder": 1,
+    "releaseOrder": 53,
+    "synopsis": "Across centuries of history, brave Wakandan warriors travel the world to retrieve stolen vibranium artifacts before they spark chaos.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Eyes%20of%20Wakanda",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Hatut Zaraze",
+        "role": "hero"
+      },
+      {
+        "name": "Noni",
+        "role": "ally"
+      },
+      {
+        "name": "Artifact Thieves",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-captain-america-1",
+    "title": "Captain America: The First Avenger",
+    "type": "film",
+    "era": "Origins & Ancient Past",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2011,
+    "inUniverseDate": "1942–1945",
+    "runtimeMinutes": 124,
+    "essentialTag": "essential",
+    "chronologicalOrder": 2,
+    "releaseOrder": 5,
+    "synopsis": "Rejected by the military, determined Steve Rogers volunteers for an experimental super-soldier program to fight the Red Skull and Hydra.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Captain%20America%20The%20First%20Avenger",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Steve Rogers",
+        "role": "hero"
+      },
+      {
+        "name": "Peggy Carter",
+        "role": "ally"
+      },
+      {
+        "name": "Bucky Barnes",
+        "role": "ally"
+      },
+      {
+        "name": "Red Skull",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.jpg"
+  },
+  {
+    "id": "mcu-captain-marvel",
+    "title": "Captain Marvel",
+    "type": "film",
+    "era": "Origins & Ancient Past",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2019,
+    "inUniverseDate": "1995",
+    "runtimeMinutes": 123,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 3,
+    "releaseOrder": 21,
+    "synopsis": "A Kree warrior crash-lands on 1990s Earth and uncovers buried memories of her human life alongside a young Nick Fury.",
+    "rating": 6.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Captain%20Marvel%202019",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Carol Danvers",
+        "role": "hero"
+      },
+      {
+        "name": "Nick Fury",
+        "role": "ally"
+      },
+      {
+        "name": "Talos",
+        "role": "ally"
+      },
+      {
+        "name": "Yon-Rogg",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-iron-man",
+    "title": "Iron Man",
+    "type": "film",
+    "era": "Phase 1 · Assemble",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2008,
+    "inUniverseDate": "2010",
+    "runtimeMinutes": 126,
+    "essentialTag": "essential",
+    "chronologicalOrder": 4,
+    "releaseOrder": 1,
+    "synopsis": "After escaping captivity in Afghanistan in a makeshift suit of armor, billionaire inventor Tony Stark remakes himself into Iron Man.",
+    "rating": 7.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Iron%20Man%202008",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Tony Stark",
+        "role": "hero"
+      },
+      {
+        "name": "Pepper Potts",
+        "role": "ally"
+      },
+      {
+        "name": "Rhodey",
+        "role": "ally"
+      },
+      {
+        "name": "Obadiah Stane",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-iron-man-2",
+    "title": "Iron Man 2",
+    "type": "film",
+    "era": "Phase 1 · Assemble",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2010,
+    "inUniverseDate": "2011",
+    "runtimeMinutes": 124,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 5,
+    "releaseOrder": 3,
+    "synopsis": "Facing government pressure and a poisoning arc reactor, Tony Stark confronts rival Justin Hammer and a vengeful physicist.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Iron%20Man%202",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Tony Stark",
+        "role": "hero"
+      },
+      {
+        "name": "Natasha Romanoff",
+        "role": "ally"
+      },
+      {
+        "name": "Whiplash",
+        "role": "villain"
+      },
+      {
+        "name": "Justin Hammer",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ed/Iron_Man_2_poster.jpg"
+  },
+  {
+    "id": "mcu-incredible-hulk",
+    "title": "The Incredible Hulk",
+    "type": "film",
+    "era": "Phase 1 · Assemble",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2008,
+    "inUniverseDate": "2011",
+    "runtimeMinutes": 112,
+    "essentialTag": "optional",
+    "chronologicalOrder": 6,
+    "releaseOrder": 2,
+    "synopsis": "On the run from General Ross, scientist Bruce Banner hunts for a cure to his gamma-fueled transformations before a worse monster rises.",
+    "rating": 6.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Incredible%20Hulk%202008",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Bruce Banner",
+        "role": "hero"
+      },
+      {
+        "name": "Betty Ross",
+        "role": "ally"
+      },
+      {
+        "name": "Abomination",
+        "role": "villain"
+      },
+      {
+        "name": "General Ross",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f0/The_Incredible_Hulk_%28film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-thor",
+    "title": "Thor",
+    "type": "film",
+    "era": "Phase 1 · Assemble",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2011,
+    "inUniverseDate": "2011",
+    "runtimeMinutes": 115,
+    "essentialTag": "essential",
+    "chronologicalOrder": 7,
+    "releaseOrder": 4,
+    "synopsis": "Banished from Asgard to New Mexico after reigniting an ancient war, the reckless god of thunder must earn back his hammer.",
+    "rating": 7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Thor%202011",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Jane Foster",
+        "role": "ally"
+      },
+      {
+        "name": "Heimdall",
+        "role": "ally"
+      },
+      {
+        "name": "Loki",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/95/Thor_%28film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-avengers",
+    "title": "The Avengers",
+    "type": "film",
+    "era": "Phase 1 · Assemble",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2012,
+    "inUniverseDate": "2012",
+    "runtimeMinutes": 143,
+    "essentialTag": "essential",
+    "chronologicalOrder": 8,
+    "releaseOrder": 6,
+    "synopsis": "Nick Fury gathers Earth's mightiest heroes for the first time to stop Loki and an alien armada from invading New York City.",
+    "rating": 8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Avengers%202012",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Iron Man",
+        "role": "hero"
+      },
+      {
+        "name": "Captain America",
+        "role": "hero"
+      },
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Loki",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-thor-dark-world",
+    "title": "Thor: The Dark World",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2013,
+    "inUniverseDate": "2013",
+    "runtimeMinutes": 112,
+    "essentialTag": "optional",
+    "chronologicalOrder": 9,
+    "releaseOrder": 8,
+    "synopsis": "When an ancient relic called the Aether awakens inside Jane Foster, Thor forges an uneasy alliance with Loki to protect the Nine Realms.",
+    "rating": 6.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Thor%20The%20Dark%20World",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Loki",
+        "role": "antihero"
+      },
+      {
+        "name": "Jane Foster",
+        "role": "ally"
+      },
+      {
+        "name": "Malekith",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7f/Thor_The_Dark_World_poster.jpg"
+  },
+  {
+    "id": "mcu-iron-man-3",
+    "title": "Iron Man 3",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2013,
+    "inUniverseDate": "Dec 2013",
+    "runtimeMinutes": 130,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 10,
+    "releaseOrder": 7,
+    "synopsis": "Shaken by the Battle of New York, Tony Stark is stripped of his armor and relies on wit alone to expose a shadowy threat.",
+    "rating": 7.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Iron%20Man%203",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Tony Stark",
+        "role": "hero"
+      },
+      {
+        "name": "Pepper Potts",
+        "role": "ally"
+      },
+      {
+        "name": "Rhodey",
+        "role": "ally"
+      },
+      {
+        "name": "Aldrich Killian",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/19/Iron_Man_3_poster.jpg"
+  },
+  {
+    "id": "mcu-winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2014,
+    "inUniverseDate": "2014",
+    "runtimeMinutes": 136,
+    "essentialTag": "essential",
+    "chronologicalOrder": 11,
+    "releaseOrder": 9,
+    "synopsis": "Steve Rogers uncovers a deep conspiracy inside S.H.I.E.L.D. while pursued by a ghost-like assassin tied directly to his past.",
+    "rating": 7.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Captain%20America%20The%20Winter%20Soldier",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Steve Rogers",
+        "role": "hero"
+      },
+      {
+        "name": "Natasha Romanoff",
+        "role": "ally"
+      },
+      {
+        "name": "Bucky Barnes",
+        "role": "antihero"
+      },
+      {
+        "name": "Alexander Pierce",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9e/Captain_America_The_Winter_Soldier_poster.jpg"
+  },
+  {
+    "id": "mcu-gotg-1",
+    "title": "Guardians of the Galaxy",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2014,
+    "inUniverseDate": "2014",
+    "runtimeMinutes": 121,
+    "essentialTag": "essential",
+    "chronologicalOrder": 12,
+    "releaseOrder": 10,
+    "synopsis": "A crew of cosmic misfits unwittingly steals a mysterious orb and unites to stop a zealot from erasing an innocent world.",
+    "rating": 8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Guardians%20of%20the%20Galaxy",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Star-Lord",
+        "role": "hero"
+      },
+      {
+        "name": "Gamora",
+        "role": "hero"
+      },
+      {
+        "name": "Rocket",
+        "role": "ally"
+      },
+      {
+        "name": "Ronan",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/33/Guardians_of_the_Galaxy_%28film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-gotg-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2017,
+    "inUniverseDate": "Late 2014",
+    "runtimeMinutes": 136,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 13,
+    "releaseOrder": 15,
+    "synopsis": "Peter Quill finally meets his enigmatic celestial father, testing the fragile bonds holding his found family together.",
+    "rating": 7.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Guardians%20of%20the%20Galaxy%20Vol%202",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Star-Lord",
+        "role": "hero"
+      },
+      {
+        "name": "Gamora",
+        "role": "ally"
+      },
+      {
+        "name": "Yondu",
+        "role": "antihero"
+      },
+      {
+        "name": "Ego",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/32/Guardians_of_the_Galaxy_Vol._2_poster.jpg"
+  },
+  {
+    "id": "mcu-age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2015,
+    "inUniverseDate": "2015",
+    "runtimeMinutes": 141,
+    "essentialTag": "essential",
+    "chronologicalOrder": 14,
+    "releaseOrder": 11,
+    "synopsis": "Tony Stark's well-meaning peacekeeping AI turns against humanity, forcing the Avengers and two enhanced newcomers to stop extinction.",
+    "rating": 7.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Avengers%20Age%20of%20Ultron",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Iron Man",
+        "role": "hero"
+      },
+      {
+        "name": "Captain America",
+        "role": "hero"
+      },
+      {
+        "name": "Wanda Maximoff",
+        "role": "ally"
+      },
+      {
+        "name": "Ultron",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_Age_of_Ultron_poster.jpg"
+  },
+  {
+    "id": "mcu-ant-man",
+    "title": "Ant-Man",
+    "type": "film",
+    "era": "Phase 2 · Rising Threats",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2015,
+    "inUniverseDate": "2015",
+    "runtimeMinutes": 117,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 15,
+    "releaseOrder": 12,
+    "synopsis": "Armed with a suit that shrinks him while multiplying strength, burglar Scott Lang trains under Hank Pym for one high-stakes heist.",
+    "rating": 7.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Ant-Man%202015",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Scott Lang",
+        "role": "hero"
+      },
+      {
+        "name": "Hope van Dyne",
+        "role": "ally"
+      },
+      {
+        "name": "Hank Pym",
+        "role": "ally"
+      },
+      {
+        "name": "Yellowjacket",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/12/Ant-Man_%28film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-civil-war",
+    "title": "Captain America: Civil War",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2016,
+    "inUniverseDate": "2016",
+    "runtimeMinutes": 147,
+    "essentialTag": "essential",
+    "chronologicalOrder": 16,
+    "releaseOrder": 13,
+    "synopsis": "International oversight fractures the Avengers into opposing camps, leaving the team vulnerable to a calculating mastermind.",
+    "rating": 7.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Captain%20America%20Civil%20War",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Captain America",
+        "role": "hero"
+      },
+      {
+        "name": "Iron Man",
+        "role": "hero"
+      },
+      {
+        "name": "Black Panther",
+        "role": "ally"
+      },
+      {
+        "name": "Zemo",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg"
+  },
+  {
+    "id": "mcu-black-widow",
+    "title": "Black Widow",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "2016",
+    "runtimeMinutes": 134,
+    "essentialTag": "optional",
+    "chronologicalOrder": 17,
+    "releaseOrder": 26,
+    "synopsis": "In the fallout of the Avengers' split, Natasha Romanoff reunites with her estranged spy family to dismantle the Red Room.",
+    "rating": 6.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Black%20Widow%202021",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Natasha Romanoff",
+        "role": "hero"
+      },
+      {
+        "name": "Yelena Belova",
+        "role": "ally"
+      },
+      {
+        "name": "Red Guardian",
+        "role": "ally"
+      },
+      {
+        "name": "Dreykov",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Black_Widow_%282021_film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-black-panther",
+    "title": "Black Panther",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2018,
+    "inUniverseDate": "2016",
+    "runtimeMinutes": 134,
+    "essentialTag": "essential",
+    "chronologicalOrder": 18,
+    "releaseOrder": 18,
+    "synopsis": "Returning home to claim Wakanda's throne, T'Challa faces a formidable challenger demanding a radical new path for his kingdom.",
+    "rating": 7.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Black%20Panther%202018",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "T'Challa",
+        "role": "hero"
+      },
+      {
+        "name": "Shuri",
+        "role": "ally"
+      },
+      {
+        "name": "Okoye",
+        "role": "ally"
+      },
+      {
+        "name": "Killmonger",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-spider-man-homecoming",
+    "title": "Spider-Man: Homecoming",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2017,
+    "inUniverseDate": "Late 2016",
+    "runtimeMinutes": 133,
+    "essentialTag": "essential",
+    "chronologicalOrder": 19,
+    "releaseOrder": 16,
+    "synopsis": "Eager to prove himself beyond neighborhood patrol, teenager Peter Parker investigates a weapons ring built from salvaged alien tech.",
+    "rating": 7.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Spider-Man%20Homecoming",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Peter Parker",
+        "role": "hero"
+      },
+      {
+        "name": "Ned Leeds",
+        "role": "ally"
+      },
+      {
+        "name": "Tony Stark",
+        "role": "ally"
+      },
+      {
+        "name": "Vulture",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f9/Spider-Man_Homecoming_poster.jpg"
+  },
+  {
+    "id": "mcu-doctor-strange",
+    "title": "Doctor Strange",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2016,
+    "inUniverseDate": "2016–2017",
+    "runtimeMinutes": 115,
+    "essentialTag": "essential",
+    "chronologicalOrder": 20,
+    "releaseOrder": 14,
+    "synopsis": "After a devastating accident ends his surgical career, Stephen Strange seeks healing in Kamar-Taj and unlocks the mystic arts.",
+    "rating": 7.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Doctor%20Strange%202016",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Stephen Strange",
+        "role": "hero"
+      },
+      {
+        "name": "Wong",
+        "role": "ally"
+      },
+      {
+        "name": "Ancient One",
+        "role": "ally"
+      },
+      {
+        "name": "Kaecilius",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a1/Doctor_Strange_%282016_film%29_poster.jpg"
+  },
+  {
+    "id": "mcu-thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2017,
+    "inUniverseDate": "2017",
+    "runtimeMinutes": 130,
+    "essentialTag": "essential",
+    "chronologicalOrder": 21,
+    "releaseOrder": 17,
+    "synopsis": "Imprisoned across the cosmos without his hammer, Thor races home to stop Hela from triggering Asgard's prophesied destruction.",
+    "rating": 7.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Thor%20Ragnarok",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Loki",
+        "role": "antihero"
+      },
+      {
+        "name": "Valkyrie",
+        "role": "ally"
+      },
+      {
+        "name": "Hela",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg"
+  },
+  {
+    "id": "mcu-ant-man-wasp",
+    "title": "Ant-Man and the Wasp",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2018,
+    "inUniverseDate": "Early 2018",
+    "runtimeMinutes": 118,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 22,
+    "releaseOrder": 20,
+    "synopsis": "Under house arrest, Scott Lang teams up with Hope van Dyne on a daring rescue mission into the unpredictable Quantum Realm.",
+    "rating": 7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Ant-Man%20and%20the%20Wasp",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Scott Lang",
+        "role": "hero"
+      },
+      {
+        "name": "Hope van Dyne",
+        "role": "hero"
+      },
+      {
+        "name": "Hank Pym",
+        "role": "ally"
+      },
+      {
+        "name": "Ghost",
+        "role": "antihero"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2c/Ant-Man_and_the_Wasp_poster.jpg"
+  },
+  {
+    "id": "mcu-infinity-war",
+    "title": "Avengers: Infinity War",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2018,
+    "inUniverseDate": "2018",
+    "runtimeMinutes": 149,
+    "essentialTag": "essential",
+    "chronologicalOrder": 23,
+    "releaseOrder": 19,
+    "synopsis": "Heroes across Earth and deep space converge to stop Thanos from uniting all six Infinity Stones and erasing half of all life.",
+    "rating": 8.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Avengers%20Infinity%20War",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Iron Man",
+        "role": "hero"
+      },
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Doctor Strange",
+        "role": "hero"
+      },
+      {
+        "name": "Thanos",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg"
+  },
+  {
+    "id": "mcu-endgame",
+    "title": "Avengers: Endgame",
+    "type": "film",
+    "era": "Phase 3 · Endgame",
+    "saga": "The Infinity Saga",
+    "releaseYear": 2019,
+    "inUniverseDate": "2018–2023",
+    "runtimeMinutes": 181,
+    "essentialTag": "essential",
+    "chronologicalOrder": 24,
+    "releaseOrder": 22,
+    "synopsis": "Reeling from catastrophic loss, the surviving Avengers risk one impossible plan to undo the Snap and restore the universe.",
+    "rating": 8.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Avengers%20Endgame",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Iron Man",
+        "role": "hero"
+      },
+      {
+        "name": "Captain America",
+        "role": "hero"
+      },
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Thanos",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg"
+  },
+  {
+    "id": "mcu-loki-s1",
+    "title": "Loki (Season 1)",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "Outside Time",
+    "runtimeMinutes": 310,
+    "essentialTag": "essential",
+    "chronologicalOrder": 25,
+    "releaseOrder": 25,
+    "synopsis": "Captured by the Time Variance Authority after escaping with the Tesseract, an alternate Loki uncovers the fragile Sacred Timeline.",
+    "rating": 8.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Loki%20Season%201",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Loki",
+        "role": "antihero"
+      },
+      {
+        "name": "Sylvie",
+        "role": "ally"
+      },
+      {
+        "name": "Mobius",
+        "role": "ally"
+      },
+      {
+        "name": "He Who Remains",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-wandavision",
+    "title": "WandaVision",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "Late 2023",
+    "runtimeMinutes": 350,
+    "essentialTag": "essential",
+    "chronologicalOrder": 26,
+    "releaseOrder": 24,
+    "synopsis": "Grief transforms a quiet New Jersey town into shifting sitcom eras where Wanda Maximoff holds an impossible illusion together.",
+    "rating": 7.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=WandaVision",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Wanda Maximoff",
+        "role": "antihero"
+      },
+      {
+        "name": "Vision",
+        "role": "ally"
+      },
+      {
+        "name": "Monica Rambeau",
+        "role": "ally"
+      },
+      {
+        "name": "Agatha Harkness",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-shang-chi",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "2024",
+    "runtimeMinutes": 132,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 27,
+    "releaseOrder": 27,
+    "synopsis": "A quiet San Francisco valet is pulled back into the shadow of his immortal father and the ancient Ten Rings organization.",
+    "rating": 7.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Shang-Chi%20and%20the%20Legend%20of%20the%20Ten%20Rings",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Shang-Chi",
+        "role": "hero"
+      },
+      {
+        "name": "Katy",
+        "role": "ally"
+      },
+      {
+        "name": "Xialing",
+        "role": "ally"
+      },
+      {
+        "name": "Wenwu",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/74/Shang-Chi_and_the_Legend_of_the_Ten_Rings_poster.jpeg"
+  },
+  {
+    "id": "mcu-falcon-winter-soldier",
+    "title": "The Falcon and the Winter Soldier",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "2024",
+    "runtimeMinutes": 325,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 28,
+    "releaseOrder": 28,
+    "synopsis": "Sam Wilson and Bucky Barnes confront the weight of Captain America's shield amid a tense, fractured post-Blip world.",
+    "rating": 7.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Falcon%20and%20the%20Winter%20Soldier",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Sam Wilson",
+        "role": "hero"
+      },
+      {
+        "name": "Bucky Barnes",
+        "role": "hero"
+      },
+      {
+        "name": "John Walker",
+        "role": "antihero"
+      },
+      {
+        "name": "Karli Morgenthau",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2019,
+    "inUniverseDate": "Summer 2024",
+    "runtimeMinutes": 129,
+    "essentialTag": "essential",
+    "chronologicalOrder": 29,
+    "releaseOrder": 23,
+    "synopsis": "A European school trip turns chaotic when Nick Fury recruits Peter Parker against elemental monsters and a charismatic newcomer.",
+    "rating": 7.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Spider-Man%20Far%20From%20Home",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Peter Parker",
+        "role": "hero"
+      },
+      {
+        "name": "MJ",
+        "role": "ally"
+      },
+      {
+        "name": "Nick Fury",
+        "role": "ally"
+      },
+      {
+        "name": "Mysterio",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spider-Man_Far_From_Home_poster.jpg"
+  },
+  {
+    "id": "mcu-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "Late 2024",
+    "runtimeMinutes": 148,
+    "essentialTag": "essential",
+    "chronologicalOrder": 30,
+    "releaseOrder": 30,
+    "synopsis": "When a spell to restore his secret identity goes awry, Peter Parker must contain visitors pulled in from neighboring universes.",
+    "rating": 8.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Spider-Man%20No%20Way%20Home",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Peter Parker",
+        "role": "hero"
+      },
+      {
+        "name": "Doctor Strange",
+        "role": "ally"
+      },
+      {
+        "name": "MJ",
+        "role": "ally"
+      },
+      {
+        "name": "Green Goblin",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg"
+  },
+  {
+    "id": "mcu-eternals",
+    "title": "Eternals",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "Late 2024",
+    "runtimeMinutes": 156,
+    "essentialTag": "optional",
+    "chronologicalOrder": 31,
+    "releaseOrder": 29,
+    "synopsis": "Immortal beings who quietly guided humanity for millennia reunite against an ancient threat and question their creators' purpose.",
+    "rating": 6.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Eternals%202021",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Sersi",
+        "role": "hero"
+      },
+      {
+        "name": "Ikaris",
+        "role": "hero"
+      },
+      {
+        "name": "Thena",
+        "role": "ally"
+      },
+      {
+        "name": "Kro",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9b/Eternals_%28film%29_poster.jpeg"
+  },
+  {
+    "id": "mcu-multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "Late 2024",
+    "runtimeMinutes": 126,
+    "essentialTag": "essential",
+    "chronologicalOrder": 32,
+    "releaseOrder": 33,
+    "synopsis": "Protecting a teen who can leap between realities, Doctor Strange crosses strange alternate worlds pursued by a relentless magical force.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Doctor%20Strange%20in%20the%20Multiverse%20of%20Madness",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Doctor Strange",
+        "role": "hero"
+      },
+      {
+        "name": "America Chavez",
+        "role": "ally"
+      },
+      {
+        "name": "Wong",
+        "role": "ally"
+      },
+      {
+        "name": "Scarlet Witch",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/17/Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg"
+  },
+  {
+    "id": "mcu-hawkeye",
+    "title": "Hawkeye",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2021,
+    "inUniverseDate": "Dec 2024",
+    "runtimeMinutes": 290,
+    "essentialTag": "optional",
+    "chronologicalOrder": 33,
+    "releaseOrder": 31,
+    "synopsis": "Clint Barton tries to get home for Christmas in New York until an eager young archer pulls him back into unfinished business.",
+    "rating": 7.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Hawkeye%202021",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Clint Barton",
+        "role": "hero"
+      },
+      {
+        "name": "Kate Bishop",
+        "role": "hero"
+      },
+      {
+        "name": "Yelena Belova",
+        "role": "antihero"
+      },
+      {
+        "name": "Kingpin",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-moon-knight",
+    "title": "Moon Knight",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "Spring 2025",
+    "runtimeMinutes": 298,
+    "essentialTag": "optional",
+    "chronologicalOrder": 34,
+    "releaseOrder": 32,
+    "synopsis": "A mild-mannered museum clerk shares his body with a hardened mercenary caught inside a deadly feud between Egyptian gods.",
+    "rating": 7.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Moon%20Knight",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Moon Knight",
+        "role": "hero"
+      },
+      {
+        "name": "Layla",
+        "role": "ally"
+      },
+      {
+        "name": "Arthur Harrow",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4a/Moon_Knight_%28Marc_Spector%29.png"
+  },
+  {
+    "id": "mcu-she-hulk",
+    "title": "She-Hulk: Attorney at Law",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "Summer 2025",
+    "runtimeMinutes": 296,
+    "essentialTag": "optional",
+    "chronologicalOrder": 35,
+    "releaseOrder": 36,
+    "synopsis": "Lawyer Jennifer Walters juggles superhuman courtroom cases and everyday life after accidentally gaining Hulk powers of her own.",
+    "rating": 5.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=She-Hulk%20Attorney%20at%20Law",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "She-Hulk",
+        "role": "hero"
+      },
+      {
+        "name": "Bruce Banner",
+        "role": "ally"
+      },
+      {
+        "name": "Daredevil",
+        "role": "ally"
+      },
+      {
+        "name": "Titania",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-ms-marvel",
+    "title": "Ms. Marvel",
+    "type": "series",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "Late 2025",
+    "runtimeMinutes": 237,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 36,
+    "releaseOrder": 34,
+    "synopsis": "Avengers superfan Kamala Khan discovers cosmic powers tied to a family bangle while balancing high school in Jersey City.",
+    "rating": 6.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Ms%20Marvel",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Kamala Khan",
+        "role": "hero"
+      },
+      {
+        "name": "Bruno",
+        "role": "ally"
+      },
+      {
+        "name": "Najma",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8a/Generations_Ms._Marvel_%26_Ms._Marvel_Vol_1_1.png"
+  },
+  {
+    "id": "mcu-werewolf-by-night",
+    "title": "Werewolf by Night",
+    "type": "special",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "2025",
+    "runtimeMinutes": 52,
+    "essentialTag": "optional",
+    "chronologicalOrder": 37,
+    "releaseOrder": 37,
+    "synopsis": "A monochrome tribute to classic monster tales finds a secret cabal of hunters competing through a deadly night for a powerful relic.",
+    "rating": 7.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Werewolf%20by%20Night",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Jack Russell",
+        "role": "antihero"
+      },
+      {
+        "name": "Elsa Bloodstone",
+        "role": "ally"
+      },
+      {
+        "name": "Man-Thing",
+        "role": "ally"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/06/Werewolf_by_Night_%28TV_special%29_poster.jpg"
+  },
+  {
+    "id": "mcu-wakanda-forever",
+    "title": "Black Panther: Wakanda Forever",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "2025",
+    "runtimeMinutes": 161,
+    "essentialTag": "essential",
+    "chronologicalOrder": 38,
+    "releaseOrder": 38,
+    "synopsis": "Mourning King T'Challa, Wakanda defends its sovereignty against global powers and a hidden undersea kingdom led by Namor.",
+    "rating": 6.7,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Black%20Panther%20Wakanda%20Forever",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Shuri",
+        "role": "hero"
+      },
+      {
+        "name": "Okoye",
+        "role": "ally"
+      },
+      {
+        "name": "Riri Williams",
+        "role": "ally"
+      },
+      {
+        "name": "Namor",
+        "role": "antihero"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/Black_Panther_Wakanda_Forever_poster.jpg"
+  },
+  {
+    "id": "mcu-thor-love-thunder",
+    "title": "Thor: Love and Thunder",
+    "type": "film",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "2025",
+    "runtimeMinutes": 119,
+    "essentialTag": "optional",
+    "chronologicalOrder": 39,
+    "releaseOrder": 35,
+    "synopsis": "Thor searches for inner peace until a grieving killer dubbed the God Butcher draws him and Jane Foster back to war.",
+    "rating": 6.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Thor%20Love%20and%20Thunder",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Thor",
+        "role": "hero"
+      },
+      {
+        "name": "Jane Foster",
+        "role": "hero"
+      },
+      {
+        "name": "Valkyrie",
+        "role": "ally"
+      },
+      {
+        "name": "Gorr",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/88/Thor_Love_and_Thunder_poster.jpeg"
+  },
+  {
+    "id": "mcu-gotg-holiday",
+    "title": "The Guardians of the Galaxy Holiday Special",
+    "type": "special",
+    "era": "Phase 4 · Fractured Reality",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2022,
+    "inUniverseDate": "Dec 2025",
+    "runtimeMinutes": 42,
+    "essentialTag": "optional",
+    "chronologicalOrder": 40,
+    "releaseOrder": 39,
+    "synopsis": "Drax and Mantis visit Earth on a chaotic holiday quest to surprise Peter Quill with his childhood hero, Kevin Bacon.",
+    "rating": 6.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Guardians%20of%20the%20Galaxy%20Holiday%20Special",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Drax",
+        "role": "hero"
+      },
+      {
+        "name": "Mantis",
+        "role": "hero"
+      },
+      {
+        "name": "Star-Lord",
+        "role": "ally"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e3/The_Guardians_of_the_Galaxy_Holiday_Special_poster.jpg"
+  },
+  {
+    "id": "mcu-quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "type": "film",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2023,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 124,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 41,
+    "releaseOrder": 40,
+    "synopsis": "Scott Lang and his family are pulled into a hidden civilization inside the Quantum Realm ruled by the exiled conqueror Kang.",
+    "rating": 6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Ant-Man%20and%20the%20Wasp%20Quantumania",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Scott Lang",
+        "role": "hero"
+      },
+      {
+        "name": "Hope van Dyne",
+        "role": "hero"
+      },
+      {
+        "name": "Cassie Lang",
+        "role": "ally"
+      },
+      {
+        "name": "Kang",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/30/Ant-Man_and_the_Wasp_Quantumania_poster.jpg"
+  },
+  {
+    "id": "mcu-gotg-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "type": "film",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2023,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 150,
+    "essentialTag": "essential",
+    "chronologicalOrder": 42,
+    "releaseOrder": 41,
+    "synopsis": "An attack leaves Rocket fighting for his life, driving the Guardians to confront the ruthless creator behind his origins.",
+    "rating": 7.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Guardians%20of%20the%20Galaxy%20Vol%203",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Rocket",
+        "role": "hero"
+      },
+      {
+        "name": "Star-Lord",
+        "role": "hero"
+      },
+      {
+        "name": "Nebula",
+        "role": "ally"
+      },
+      {
+        "name": "High Evolutionary",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg"
+  },
+  {
+    "id": "mcu-secret-invasion",
+    "title": "Secret Invasion",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2023,
+    "inUniverseDate": "Late 2026",
+    "runtimeMinutes": 260,
+    "essentialTag": "optional",
+    "chronologicalOrder": 43,
+    "releaseOrder": 42,
+    "synopsis": "Nick Fury returns to Earth to uncover a covert faction of shapeshifting Skrulls quietly infiltrating world leadership.",
+    "rating": 5.9,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Secret%20Invasion",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Nick Fury",
+        "role": "hero"
+      },
+      {
+        "name": "Talos",
+        "role": "ally"
+      },
+      {
+        "name": "Sonya Falsworth",
+        "role": "ally"
+      },
+      {
+        "name": "Gravik",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/64/Secretinvasion1.jpg"
+  },
+  {
+    "id": "mcu-loki-s2",
+    "title": "Loki (Season 2)",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2023,
+    "inUniverseDate": "Outside Time",
+    "runtimeMinutes": 310,
+    "essentialTag": "essential",
+    "chronologicalOrder": 44,
+    "releaseOrder": 43,
+    "synopsis": "As the Temporal Loom threatens to erase every branching universe, Loki slips through time searching for a way to save free will.",
+    "rating": 8.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Loki%20Season%202",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Loki",
+        "role": "hero"
+      },
+      {
+        "name": "Mobius",
+        "role": "ally"
+      },
+      {
+        "name": "Ouroboros",
+        "role": "ally"
+      },
+      {
+        "name": "Sylvie",
+        "role": "ally"
+      }
+    ]
+  },
+  {
+    "id": "mcu-the-marvels",
+    "title": "The Marvels",
+    "type": "film",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2023,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 105,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 45,
+    "releaseOrder": 44,
+    "synopsis": "When a cosmic rift entangles their powers, Carol Danvers, Monica Rambeau, and Kamala Khan must learn to fight as one team.",
+    "rating": 5.5,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Marvels",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Carol Danvers",
+        "role": "hero"
+      },
+      {
+        "name": "Monica Rambeau",
+        "role": "hero"
+      },
+      {
+        "name": "Kamala Khan",
+        "role": "hero"
+      },
+      {
+        "name": "Dar-Benn",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7a/The_Marvels_poster.jpg"
+  },
+  {
+    "id": "mcu-echo",
+    "title": "Echo",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2024,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 215,
+    "essentialTag": "optional",
+    "chronologicalOrder": 46,
+    "releaseOrder": 45,
+    "synopsis": "Pursued by Wilson Fisk's criminal empire, Maya Lopez returns to her Oklahoma hometown to confront her family legacy.",
+    "rating": 6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Echo%202024",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Maya Lopez",
+        "role": "antihero"
+      },
+      {
+        "name": "Chula",
+        "role": "ally"
+      },
+      {
+        "name": "Kingpin",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "type": "film",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2024,
+    "inUniverseDate": "Multiverse",
+    "runtimeMinutes": 128,
+    "essentialTag": "essential",
+    "chronologicalOrder": 47,
+    "releaseOrder": 46,
+    "synopsis": "To save his fading universe from erasure, Wade Wilson recruits a reluctant, battle-worn Logan from deep inside the Void.",
+    "rating": 7.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Deadpool%20and%20Wolverine",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Deadpool",
+        "role": "antihero"
+      },
+      {
+        "name": "Wolverine",
+        "role": "antihero"
+      },
+      {
+        "name": "Cassandra Nova",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg"
+  },
+  {
+    "id": "mcu-agatha-all-along",
+    "title": "Agatha All Along",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2024,
+    "inUniverseDate": "2026",
+    "runtimeMinutes": 365,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 48,
+    "releaseOrder": 47,
+    "synopsis": "Stripped of her powers, Agatha Harkness assembles a mismatched coven to brave the perilous trials of the Witches' Road.",
+    "rating": 7.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Agatha%20All%20Along",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Agatha Harkness",
+        "role": "antihero"
+      },
+      {
+        "name": "Billy Maximoff",
+        "role": "ally"
+      },
+      {
+        "name": "Rio Vidal",
+        "role": "ally"
+      }
+    ]
+  },
+  {
+    "id": "mcu-brave-new-world",
+    "title": "Captain America: Brave New World",
+    "type": "film",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 118,
+    "essentialTag": "essential",
+    "chronologicalOrder": 49,
+    "releaseOrder": 48,
+    "synopsis": "Now carrying the shield, Sam Wilson steps into an international flashpoint tied to a newly elected President Thaddeus Ross.",
+    "rating": 6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Captain%20America%20Brave%20New%20World",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Sam Wilson",
+        "role": "hero"
+      },
+      {
+        "name": "Joaquin Torres",
+        "role": "ally"
+      },
+      {
+        "name": "Red Hulk",
+        "role": "villain"
+      },
+      {
+        "name": "The Leader",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a4/Captain_America_Brave_New_World_poster.jpg"
+  },
+  {
+    "id": "mcu-daredevil-ba-s1",
+    "title": "Daredevil: Born Again (Season 1)",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 380,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 50,
+    "releaseOrder": 49,
+    "synopsis": "Matt Murdock fights for justice inside New York's courts as Wilson Fisk mounts a bold political climb toward City Hall.",
+    "rating": 8.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Daredevil%20Born%20Again",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Matt Murdock",
+        "role": "hero"
+      },
+      {
+        "name": "Karen Page",
+        "role": "ally"
+      },
+      {
+        "name": "Wilson Fisk",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-thunderbolts",
+    "title": "Thunderbolts*",
+    "type": "film",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 126,
+    "essentialTag": "essential",
+    "chronologicalOrder": 51,
+    "releaseOrder": 50,
+    "synopsis": "A bruised crew of former spies, soldiers, and anti-heroes is lured into a deadly trap and forced to become an unlikely team.",
+    "rating": 7.3,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Thunderbolts%202025",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Yelena Belova",
+        "role": "antihero"
+      },
+      {
+        "name": "Bucky Barnes",
+        "role": "antihero"
+      },
+      {
+        "name": "John Walker",
+        "role": "antihero"
+      },
+      {
+        "name": "Sentry",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/Thunderbolts%2A_poster.jpg"
+  },
+  {
+    "id": "mcu-ironheart",
+    "title": "Ironheart",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 295,
+    "essentialTag": "optional",
+    "chronologicalOrder": 52,
+    "releaseOrder": 51,
+    "synopsis": "Brilliant young inventor Riri Williams returns to Chicago where her cutting-edge armored tech collides with street-level magic.",
+    "rating": 6.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Ironheart",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Riri Williams",
+        "role": "hero"
+      },
+      {
+        "name": "Natalie",
+        "role": "ally"
+      },
+      {
+        "name": "The Hood",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-marvel-zombies",
+    "title": "Marvel Zombies",
+    "type": "series",
+    "era": "Phase 5 · Incursions",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "Alt. Reality",
+    "runtimeMinutes": 136,
+    "essentialTag": "optional",
+    "chronologicalOrder": 53,
+    "releaseOrder": 54,
+    "synopsis": "In a grim alternate reality ravaged by an undead plague, surviving young heroes race across wastelands searching for a cure.",
+    "rating": 7.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Marvel%20Zombies%202025",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Ms. Marvel",
+        "role": "hero"
+      },
+      {
+        "name": "Yelena Belova",
+        "role": "hero"
+      },
+      {
+        "name": "Zombie Wanda",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Marvel_Zombies_hardcover.jpg"
+  },
+  {
+    "id": "mcu-fantastic-four-first-steps",
+    "title": "The Fantastic Four: First Steps",
+    "type": "film",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2025,
+    "inUniverseDate": "Alt. 1960s",
+    "runtimeMinutes": 125,
+    "essentialTag": "essential",
+    "chronologicalOrder": 54,
+    "releaseOrder": 52,
+    "synopsis": "On a retro-futuristic Earth, Marvel's First Family balances newfound celebrity and family bonds against the arrival of Galactus.",
+    "rating": 7.4,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Fantastic%20Four%20First%20Steps",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Reed Richards",
+        "role": "hero"
+      },
+      {
+        "name": "Sue Storm",
+        "role": "hero"
+      },
+      {
+        "name": "Johnny Storm",
+        "role": "ally"
+      },
+      {
+        "name": "Galactus",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/13/The_Fantastic_Four_First_Steps_poster.jpg"
+  },
+  {
+    "id": "mcu-wonder-man",
+    "title": "Wonder Man",
+    "type": "series",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2026,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 250,
+    "essentialTag": "optional",
+    "chronologicalOrder": 55,
+    "releaseOrder": 55,
+    "synopsis": "Struggling Hollywood actor Simon Williams auditions for a superhero role while keeping extraordinary real powers under wraps.",
+    "rating": 7.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Wonder%20Man",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Simon Williams",
+        "role": "hero"
+      },
+      {
+        "name": "Trevor Slattery",
+        "role": "ally"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/44/Wonder_Man_%28Simon_Williams%29.png"
+  },
+  {
+    "id": "mcu-daredevil-ba-s2",
+    "title": "Daredevil: Born Again (Season 2)",
+    "type": "series",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2026,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 400,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 56,
+    "releaseOrder": 56,
+    "synopsis": "As Kingpin tightens his grip over New York's streets, Matt Murdock builds an underground resistance to reclaim Hell's Kitchen.",
+    "rating": 8.2,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Daredevil%20Born%20Again%20Season%202",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Matt Murdock",
+        "role": "hero"
+      },
+      {
+        "name": "Karen Page",
+        "role": "ally"
+      },
+      {
+        "name": "Wilson Fisk",
+        "role": "villain"
+      }
+    ]
+  },
+  {
+    "id": "mcu-punisher-special",
+    "title": "The Punisher: One Last Kill",
+    "type": "special",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2026,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 51,
+    "essentialTag": "optional",
+    "chronologicalOrder": 57,
+    "releaseOrder": 57,
+    "synopsis": "Frank Castle takes on a relentless one-night reckoning against an entrenched syndicate testing the limits of his one-man war.",
+    "rating": 7.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Punisher%20One%20Last%20Kill",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Frank Castle",
+        "role": "antihero"
+      },
+      {
+        "name": "Syndicate Boss",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a0/The_Punisher_One_Last_Kill_poster.jpg"
+  },
+  {
+    "id": "mcu-spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "type": "film",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2026,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 145,
+    "essentialTag": "essential",
+    "chronologicalOrder": 58,
+    "releaseOrder": 58,
+    "synopsis": "Starting fresh with no one remembering his name, Peter Parker builds a grounded new life while New York's underworld shifts beneath him.",
+    "rating": 7.8,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Spider-Man%20Brand%20New%20Day",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Peter Parker",
+        "role": "hero"
+      },
+      {
+        "name": "Frank Castle",
+        "role": "antihero"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg"
+  },
+  {
+    "id": "mcu-visionquest",
+    "title": "VisionQuest",
+    "type": "series",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2026,
+    "inUniverseDate": "2027",
+    "runtimeMinutes": 429,
+    "essentialTag": "recommended",
+    "chronologicalOrder": 59,
+    "releaseOrder": 59,
+    "synopsis": "Restored with fragmented memories, the white Vision crosses a fractured world trying to understand what truly makes him himself.",
+    "rating": 7.6,
+    "watchUrl": "https://www.justwatch.com/us/search?q=VisionQuest",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "White Vision",
+        "role": "hero"
+      },
+      {
+        "name": "Tommy",
+        "role": "ally"
+      }
+    ]
+  },
+  {
+    "id": "mcu-avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "type": "film",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2026,
+    "inUniverseDate": "2028",
+    "runtimeMinutes": 151,
+    "essentialTag": "essential",
+    "chronologicalOrder": 60,
+    "releaseOrder": 60,
+    "synopsis": "Realities collide as Doctor Doom steps forward, uniting scattered Avengers, New Avengers, and the Fantastic Four for a last stand.",
+    "rating": 8.1,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Avengers%20Doomsday",
+    "status": "released",
+    "keyCharacters": [
+      {
+        "name": "Avengers",
+        "role": "hero"
+      },
+      {
+        "name": "Fantastic Four",
+        "role": "hero"
+      },
+      {
+        "name": "Doctor Doom",
+        "role": "villain"
+      }
+    ],
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg"
+  },
+  {
+    "id": "mcu-avengers-secret-wars",
+    "title": "Avengers: Secret Wars",
+    "type": "film",
+    "era": "Phase 6 · Doomsday & Secret Wars",
+    "saga": "The Multiverse Saga",
+    "releaseYear": 2027,
+    "inUniverseDate": "Battleworld (Upcoming)",
+    "runtimeMinutes": 0,
+    "essentialTag": "essential",
+    "chronologicalOrder": 61,
+    "releaseOrder": 61,
+    "synopsis": "Heroes gathered from colliding universes fight for the survival of every remaining timeline in the Multiverse Saga finale.",
+    "rating": 0,
+    "watchUrl": "https://www.justwatch.com/us/search?q=Avengers%20Secret%20Wars",
+    "status": "upcoming",
+    "keyCharacters": [
+      {
+        "name": "Avengers",
+        "role": "hero"
+      },
+      {
+        "name": "X-Men",
+        "role": "hero"
+      },
+      {
+        "name": "Doctor Doom",
+        "role": "villain"
+      }
+    ]
+  }
+]
